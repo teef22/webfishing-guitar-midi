@@ -1,0 +1,31 @@
+title: Full Circle
+artist: Half Moon Run
+album: Dark Eyes
+year: 2012
+duration: "3:03"
+tempo_bpm: 178
+official_tempo_bpm: 179
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+key: "F major / D minor"
+game_range: "MIDI 40-79 (E2-G5)"
+arrangement: "solo acoustic guitar"
+
+sources:
+  official_tab: "https://halfmoonrun.com/static/ed4f08892a4c878a183e4c10723a19b8/Full_Circle_Guitar_Tabs.pdf"
+  official_sheet_music: "https://halfmoonrun.com/sheet-music/"
+  ultimate_guitar_gp: "https://tabs.ultimate-guitar.com/tab/half-moon-run/full-circle-guitar-pro-1506694"
+  ultimate_guitar_chords: "https://tabs.ultimate-guitar.com/tab/half-moon-run/full-circle-chords-1162513"
+  songsterr_reference: "https://www.songsterr.com/a/wsa/half-moon-run-full-circle-tab-s195186"
+  musescore_guitar_solo: "https://musescore.com/user/5747596/scores/5024949"
+
+variants:
+  full: "Complete song form, 127 bars, section markers"
+  short: "Official 1:16 learning arrangement, 56 bars"
+  loop-verse: "8-bar seamless verse loop"
+  loop-chorus: "8-bar seamless chorus loop"
+
+notes:
+  - "Transcribed from the official free guitar tab; cross-checked against the full-song reference."
+  - "Single acoustic guitar; vocals, bass, drums and the electric solo are omitted."
+  - "The four-bar reference count-in is omitted from the playable files."

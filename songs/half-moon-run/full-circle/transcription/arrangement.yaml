@@ -1,0 +1,51 @@
+# Full Circle — Half Moon Run
+# Section map for the Webfishing guitar arrangements.
+#
+# `patterns` is a list: multiple patterns are concatenated inside one section.
+# The section marker is placed at the start of the section.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full song
+    description: Complete song form, with section markers.
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse]}
+      - {name: Chorus 1, patterns: [chorus]}
+      - {name: Verse 2, patterns: [verse]}
+      - {name: Chorus 2, patterns: [chorus]}
+      - {name: Interlude, patterns: [verse, chorus]}
+      - {name: Verse 3, patterns: [verse]}
+      - {name: Chorus 3, patterns: [chorus, chorus]}
+      - {name: Verse 4, patterns: [verse]}
+      - {name: Chorus 4, patterns: [chorus]}
+      - {name: Interlude 2, patterns: [chorus, chorus]}
+      - {name: Chorus 5, patterns: [chorus, chorus-tail]}
+      - {name: Outro, patterns: [final]}
+
+  short:
+    title: Official short arrangement
+    description: The band's 1:16 learning arrangement (intro + verse/chorus x3).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse]}
+      - {name: Chorus 1, patterns: [chorus]}
+      - {name: Verse 2, patterns: [verse]}
+      - {name: Chorus 2, patterns: [chorus]}
+      - {name: Verse 3, patterns: [verse]}
+      - {name: Chorus 3, patterns: [chorus]}
+
+  loop-verse:
+    title: Verse loop
+    description: Seamless 8-bar verse loop for background play.
+    sections:
+      - {name: Verse loop, patterns: [verse]}
+
+  loop-chorus:
+    title: Chorus loop
+    description: Seamless 8-bar chorus loop for background play.
+    sections:
+      - {name: Chorus loop, patterns: [chorus]}
