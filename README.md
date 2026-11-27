@@ -74,9 +74,10 @@ The MIDI files are generated from the song's `transcription/` data. Tooling: Pyt
 python3 -m venv .venv
 .venv/bin/pip install -e '.[dev]'
 
-make build   # regenerate the .mid files
-make verify  # check bars, notes, markers, range, polyphony, size
-make test    # run the test suite
+make build      # regenerate .mid files and SHA256SUMS
+make checksums  # refresh SHA256SUMS only
+make verify     # check bars, notes, markers, range, polyphony, size
+make test       # run the test suite
 ```
 
 See [`docs/midi-conventions.md`](docs/midi-conventions.md) and [`docs/transcription-workflow.md`](docs/transcription-workflow.md).

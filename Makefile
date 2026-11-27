@@ -2,8 +2,9 @@ PY ?= .venv/bin/python
 PYTHONPATH := src
 ARRANGEMENT := songs/half-moon-run/full-circle/transcription/arrangement.yaml
 MIDI_DIR := songs/half-moon-run/full-circle/midi
+CHECKSUMS := cd $(MIDI_DIR) && sha256sum *.mid > SHA256SUMS
 
-.PHONY: setup build verify test clean
+.PHONY: setup build checksums verify test clean
 
 setup:
 	python3 -m venv .venv
@@ -12,6 +13,10 @@ setup:
 
 build:
 	PYTHONPATH=$(PYTHONPATH) $(PY) -m webfishing_midi.cli build --arrangement $(ARRANGEMENT) --output $(MIDI_DIR)
+	$(CHECKSUMS)
+
+checksums:
+	$(CHECKSUMS)
 
 verify:
 	PYTHONPATH=$(PYTHONPATH) $(PY) -m webfishing_midi.cli verify --arrangement $(ARRANGEMENT) --output $(MIDI_DIR)
