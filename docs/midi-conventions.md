@@ -1,0 +1,41 @@
+# MIDI conventions
+
+## Naming
+
+```text
+<song-slug>.<variant>.mid
+```
+
+Examples: `full-circle.full.mid`, `full-circle.loop-verse.mid`.
+
+Variants:
+
+- `full` — complete song form, with section markers.
+- `short` — official/condensed arrangement.
+- `loop-verse` — seamless 8-bar loop.
+- `loop-chorus` — seamless 8-bar loop.
+
+## File format
+
+- Standard MIDI File, format 1, one track.
+- 480 PPQ.
+- 4/4 time signature.
+- Tempo stored in the file; song-specific.
+- Channel 0, program 25 (acoustic steel guitar) for general MIDI playback.
+- 3 MB maximum (the Webfishing MIDI Player limit).
+
+## Notes
+
+- Single acoustic-guitar arrangement; no drums, vocals or bass.
+- Pitches stay within MIDI 40–79 (E2–G5), the game's range.
+- Max six simultaneous notes; current transcriptions are monophonic.
+- Eighth-note durations are 0.5 quarter-note beats; the final note is held.
+- Velocity is approximate: accented first note of each bar, softer following notes.
+
+## Markers and comments
+
+MIDI has no literal comments or blank lines. Section names are stored as **marker meta events**; each marker is followed by a text event with its bar number. A DAW shows markers on the timeline; the Webfishing mods ignore them.
+
+## Verification
+
+`make verify` checks format, tempo, time signature, markers, exact note-on/off events, pitch range, polyphony, length and file size.

@@ -1,0 +1,95 @@
+# Webfishing Guitar MIDI
+
+Fan-made, single-guitar MIDI transcriptions for the Webfishing guitar.
+
+This repo turns official tabs and sheet music into `.mid` files that work with Webfishing guitar players/mods. Each song keeps its sources, transcription notes, and playable variants together, so the result is reproducible and easy to check.
+
+## Contents
+
+```text
+songs/
+└── half-moon-run/
+    └── full-circle/
+        ├── README.md          # sources, section map, usage notes
+        ├── midi/              # .mid variants
+        ├── sources/           # official tab links, credits
+        └── transcription/     # patterns and song arrangement
+```
+
+Each song folder contains:
+
+- `midi/` — ready-to-play `.mid` files.
+- `README.md` — source links, section map, what is included/omitted, and usage notes.
+- `sources/` — official tabs/sheet music and reference links.
+- `transcription/` — the note patterns and section arrangement used to generate the MIDI.
+
+## Catalog
+
+| Song | Artist | Variants | Status |
+|---|---|---|---|
+| [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
+
+See each song's `README.md` for its sources, section map and transcription notes. The official source PDFs are linked, not redistributed.
+
+## MIDI variants
+
+| Suffix | Purpose |
+|---|---|
+| `.full.mid` | Complete song form, with section markers |
+| `.short.mid` | Official/condensed arrangement; quick performance |
+| `.loop-verse.mid` | Seamless verse loop for background play |
+| `.loop-chorus.mid` | Seamless chorus loop |
+
+All files are single acoustic-guitar arrangements. Vocals, bass, drums, and lead solos are omitted unless a song README says otherwise. Notes are kept within the game's MIDI 40–79 range. Section names are stored as MIDI marker events — MIDI has no literal comments or blank lines.
+
+## Players and mods
+
+These are the tools that can play the files. The in-game mods are the most reliable and allow the guitar to keep playing with the menu closed.
+
+| Tool | Type | Notes |
+|---|---|---|
+| [MIDI Player](https://github.com/faytleingod499/MIDIPlayer) | In-game mod | Imports `.mid` directly; no MIDI device or loopback. Best fit for these files. |
+| [MIDI Strummer](https://github.com/puppy-girl/MidiStrummer/) | In-game mod | Plays live MIDI input through a virtual MIDI port (loopMIDI on Windows; ALSA/IAC elsewhere). |
+| [PotatoMidi](https://github.com/binury/PotatoMidi) | In-game mod | Configurable MIDI playback; guitar plus vocals/SFX. Power-user setup. |
+| [KevAquila's Guitar Player](https://github.com/KevAquila/WEBFISHING-Guitar-Player) | Standalone app | Windows; no mod; plays MIDI via input simulation. |
+| [webfishing-midi](https://github.com/yobson1/webfishing-midi) | Standalone CLI | Cross-platform; no mod; input simulation; terminal UI. |
+
+## Dependencies
+
+- [GDWeave](https://github.com/NotNite/GDWeave) — mod loader required by the in-game mods above. It is archived but still works with the current game. On Linux/Proton, set `WINEDLLOVERRIDES="winmm=n,b" %command%`. See its README for .NET 8/VC++ runtime notes.
+- [GDPatch](https://github.com/GDPatch/GDPatch) — general Godot runtime patcher and the successor direction for GDWeave. Not required for these `.mid` files; useful for future mod compatibility/development.
+
+## Tools and sources
+
+- [Webfishing Guitar Sequencer](https://sequencer.webfishing-guitar.com/) — browser tab/MIDI editor built around the game's guitar.
+- [TuxGuitar](https://github.com/helge17/tuxguitar) — free open-source tab/Guitar Pro editor; export MIDI. Arch Linux: [AUR package](https://aur.archlinux.org/packages/tuxguitar).
+- Official tabs and sheet music — linked per song in each `README.md`.
+- Reference tabs and general MIDI archives — used only when an official source is unavailable; credited per song.
+
+## Building and verifying
+
+The MIDI files are generated from the song's `transcription/` data. Tooling: Python 3.11+, `mido`, `PyYAML`, `pytest`.
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -e '.[dev]'
+
+make build   # regenerate the .mid files
+make verify  # check bars, notes, markers, range, polyphony, size
+make test    # run the test suite
+```
+
+See [`docs/midi-conventions.md`](docs/midi-conventions.md) and [`docs/transcription-workflow.md`](docs/transcription-workflow.md).
+
+## How to use
+
+1. Open a song's `midi/` folder and pick a variant.
+2. Install one of the players above.
+3. Import/play the `.mid`.
+   - MIDI Player: enable **Fit the song to the guitar's range**; use **Repeat** for loop files.
+   - MIDI Strummer: route a MIDI player to a virtual port.
+4. Keep the guitar menu open, or enable **Keep playing when menu is closed** where supported.
+
+## Legal
+
+Fan-made, non-commercial transcriptions for personal use. Song compositions and official tabs remain the property of their respective artists/authors. This repo is not affiliated with Webfishing, GDWeave, GDPatch, or any listed mod/tool. Source links and credits are kept in each song folder.
