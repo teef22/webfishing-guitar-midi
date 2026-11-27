@@ -54,6 +54,8 @@ These are the tools that can play the files. The in-game mods are the most relia
 | [KevAquila's Guitar Player](https://github.com/KevAquila/WEBFISHING-Guitar-Player) | Standalone app | Windows; no mod; plays MIDI via input simulation. |
 | [webfishing-midi](https://github.com/yobson1/webfishing-midi) | Standalone CLI | Cross-platform; no mod; input simulation; terminal UI. |
 
+New to modding? See the [Windows/Linux installation guide](docs/installation.md) for GDWeave, .NET/VC++ and MIDI Player setup.
+
 ## Dependencies
 
 - [GDWeave](https://github.com/NotNite/GDWeave) — mod loader required by the in-game mods above. It is archived but still works with the current game. On Linux/Proton, set `WINEDLLOVERRIDES="winmm=n,b" %command%`. See its README for .NET 8/VC++ runtime notes.

@@ -40,6 +40,8 @@ See [`sources/README.md`](sources/README.md) for access dates, checksums and cre
 
 ## How to use
 
+Setup: see the [Windows/Linux installation guide](../../../docs/installation.md).
+
 **MIDI Player mod** (recommended):
 
 1. Import the `.mid` from the `midi/` folder.
