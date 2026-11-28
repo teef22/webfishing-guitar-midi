@@ -1,0 +1,21 @@
+# Last Dive — Christopher Larkin (Hollow Knight: Silksong)
+# Solo fingerstyle guitar arrangement, 54 bars.
+#
+# The source has no markers. Section labels are structural: a 16-bar intro,
+# four 8-bar theme blocks and a 6-bar finale. The tempo is 70 BPM for the
+# intro and 75 BPM from bar 17, matching the official track.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 54-bar arrangement (2:12 with the tempo change).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Theme 3, patterns: [theme-3]}
+      - {name: Theme 4, patterns: [theme-4]}
+      - {name: Finale, patterns: [finale]}
