@@ -6,35 +6,6 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 
 ## Contents
 
-```text
-songs/
-├── akira-yamaoka/theme-of-laura/
-├── christopher-larkin/bone-bottom/
-├── christopher-larkin/choral-chambers/
-├── christopher-larkin/city-of-tears/
-├── christopher-larkin/dirtmouth/
-├── christopher-larkin/hollow-knight-main-theme/
-├── christopher-larkin/last-dive/
-├── christopher-larkin/nyleth/
-├── darren-korb/good-riddance/
-├── elton-john/rocket-man/
-├── free-throw/two-beers-in/
-├── gustavo-santaolalla/the-last-of-us-main-theme/
-├── half-moon-run/full-circle/
-├── john-denver/annies-song/
-├── jonathan-coulton/still-alive/
-├── marcin-przybylowicz/the-wolven-storm/
-├── norihiko-hibino/snake-eater/
-└── kristofer-maddigan/
-    ├── carnival-kerfuffle/
-    ├── die-house/
-    ├── dont-deal-with-the-devil/
-    ├── floral-fury/
-    ├── inkwell-isle-two/
-    ├── murine-corps/
-    └── winner-takes-all/
-```
-
 Each song folder contains:
 
 - `midi/` — ready-to-play `.mid` files.
@@ -44,32 +15,32 @@ Each song folder contains:
 
 ## Catalog
 
-| Song | Artist | Variants | Status |
-|---|---|---|---|
-| [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
-| [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
-| [Good Riddance](songs/darren-korb/good-riddance/) | Darren Korb (Hades) | full | Available |
-| [Annie's Song](songs/john-denver/annies-song/) | John Denver | full | Available |
-| [Two Beers In](songs/free-throw/two-beers-in/) | Free Throw | full | Available |
-| [The Wolven Storm](songs/marcin-przybylowicz/the-wolven-storm/) | Marcin Przybyłowicz (The Witcher 3) | full | Available |
-| [Snake Eater](songs/norihiko-hibino/snake-eater/) | Norihiko Hibino (Metal Gear Solid 3) | full | Available |
-| [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | full | Available |
-| [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | full | Available |
-| [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | full | Available |
-| [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | full | Available |
-| [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | full | Available |
-| [City of Tears](songs/christopher-larkin/city-of-tears/) | Christopher Larkin (Hollow Knight) | full | Available |
-| [Choral Chambers](songs/christopher-larkin/choral-chambers/) | Christopher Larkin (Silksong) | full | Available |
-| [Bone Bottom](songs/christopher-larkin/bone-bottom/) | Christopher Larkin (Silksong) | full | Available |
-| [Nyleth](songs/christopher-larkin/nyleth/) | Christopher Larkin (Silksong) | full | Available |
-| [Last Dive](songs/christopher-larkin/last-dive/) | Christopher Larkin (Silksong) | full | Available |
-| [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | full | Available |
-| [Winner Takes All](songs/kristofer-maddigan/winner-takes-all/) | Kristofer Maddigan (Cuphead) | full | Available |
+| Song | Artist | Status |
+|---|---|---|
+| [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | Available |
+| [Rocket Man](songs/elton-john/rocket-man/) | Elton John | Available |
+| [Good Riddance](songs/darren-korb/good-riddance/) | Darren Korb (Hades) | Available |
+| [Annie's Song](songs/john-denver/annies-song/) | John Denver | Available |
+| [Two Beers In](songs/free-throw/two-beers-in/) | Free Throw | Available |
+| [The Wolven Storm](songs/marcin-przybylowicz/the-wolven-storm/) | Marcin Przybyłowicz (The Witcher 3) | Available |
+| [Snake Eater](songs/norihiko-hibino/snake-eater/) | Norihiko Hibino (Metal Gear Solid 3) | Available |
+| [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | Available |
+| [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | Available |
+| [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | Available |
+| [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | Available |
+| [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | Available |
+| [City of Tears](songs/christopher-larkin/city-of-tears/) | Christopher Larkin (Hollow Knight) | Available |
+| [Choral Chambers](songs/christopher-larkin/choral-chambers/) | Christopher Larkin (Silksong) | Available |
+| [Bone Bottom](songs/christopher-larkin/bone-bottom/) | Christopher Larkin (Silksong) | Available |
+| [Nyleth](songs/christopher-larkin/nyleth/) | Christopher Larkin (Silksong) | Available |
+| [Last Dive](songs/christopher-larkin/last-dive/) | Christopher Larkin (Silksong) | Available |
+| [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | Available |
+| [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | Available |
+| [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | Available |
+| [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | Available |
+| [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | Available |
+| [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | Available |
+| [Winner Takes All](songs/kristofer-maddigan/winner-takes-all/) | Kristofer Maddigan (Cuphead) | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 
