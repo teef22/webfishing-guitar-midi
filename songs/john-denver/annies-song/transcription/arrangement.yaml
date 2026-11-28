@@ -1,0 +1,27 @@
+# Annie's Song — John Denver
+# Full 133-bar solo fingerstyle guitar arrangement.
+#
+# The source tab has no markers. Part labels are structural 27-bar blocks;
+# tags are four bars and turnarounds one bar.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 133-bar solo arrangement (2:44 at 146 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Tag 1, patterns: [tag-1]}
+      - {name: Turnaround 1, patterns: [turnaround-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Tag 2, patterns: [tag-2]}
+      - {name: Turnaround 2, patterns: [turnaround-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Tag 3, patterns: [tag-3]}
+      - {name: Turnaround 3, patterns: [turnaround-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Tag 4, patterns: [tag-4]}
+      - {name: Final tag, patterns: [final-tag]}

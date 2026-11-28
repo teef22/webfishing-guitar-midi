@@ -5,7 +5,6 @@ from pathlib import Path
 import pytest
 
 from webfishing_midi.builder import (
-    BEATS_PER_BAR,
     MIDI_MAX_PITCH,
     MIDI_MIN_PITCH,
     build_all,
@@ -92,7 +91,7 @@ def test_markers(arrangement):
         expanded = expand_variant(arrangement, key)
         assert [(marker.bar, marker.name) for marker in expanded.markers] == rows
         for marker in expanded.markers:
-            assert marker.tick % (BEATS_PER_BAR * arrangement.song.ppq) == 0
+            assert marker.tick % arrangement.song.ticks_per_bar == 0
 
 
 def test_pattern_source_alignment(arrangement):

@@ -9,6 +9,12 @@ non-commercial use.
   Elton John. The solo fingerstyle arrangement used as the source is by
   Nicolás Olivero; the MIDI here is a fan adaptation. No official tab is
   included.
+- **Annie’s Song** is written and performed by John Denver. The solo
+  fingerstyle arrangement used as the source is by `teyke`; the full-band
+  reference is by `Jesse-Gilkins2`. No official score is redistributed.
+- **Two Beers In** is by Free Throw, from *Those Days Are Gone* (2014). The
+  Songsterr multi-track tab is by `Alex Robinson`; the separate AI alternate is
+  by `Pavel558` and was not used. No official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -43,8 +49,8 @@ non-commercial use.
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
-  Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed
-  mod/tool.
+  John Denver’s estate, Free Throw, Studio MDHR, Supergiant Games, Webfishing,
+  GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

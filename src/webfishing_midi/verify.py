@@ -10,7 +10,6 @@ from typing import Iterable
 from mido import MidiFile, tempo2bpm
 
 from .builder import (
-    BEATS_PER_BAR,
     MIDI_MAX_PITCH,
     MIDI_MIN_PITCH,
     Arrangement,
@@ -51,7 +50,7 @@ def _absolute_messages(mid: MidiFile):
 def verify_expanded(expanded: ExpandedVariant) -> list[str]:
     """Data-level checks before/after writing a MIDI file."""
     errors: list[str] = []
-    total_ticks = expanded.total_bars * BEATS_PER_BAR * expanded.ppq
+    total_ticks = expanded.total_bars * expanded.ticks_per_bar
 
     if expanded.total_bars <= 0:
         errors.append("variant has no bars")
@@ -63,7 +62,7 @@ def verify_expanded(expanded: ExpandedVariant) -> list[str]:
         errors.append("first marker is not at tick 0")
 
     for marker in expanded.markers:
-        if marker.tick % (BEATS_PER_BAR * expanded.ppq) != 0:
+        if marker.tick % expanded.ticks_per_bar != 0:
             errors.append(f"marker {marker.name!r} is not on a bar boundary")
         if not 0 <= marker.tick < total_ticks:
             errors.append(f"marker {marker.name!r} is outside the file")
@@ -120,7 +119,7 @@ def verify_midi(path: Path, expanded: ExpandedVariant, song: SongData) -> tuple[
     if not messages:
         return ["MIDI file has no messages"], warnings, 0
 
-    total_ticks = expanded.total_bars * BEATS_PER_BAR * song.ppq
+    total_ticks = expanded.total_bars * expanded.ticks_per_bar
 
     # Tempo and time signature.
     tempos = [msg for _tick, msg in messages if msg.type == "set_tempo"]
@@ -148,7 +147,7 @@ def verify_midi(path: Path, expanded: ExpandedVariant, song: SongData) -> tuple[
         errors.append(f"markers differ: expected {expected_markers}, got {actual_markers}")
 
     for tick, text in actual_markers:
-        if tick % (BEATS_PER_BAR * song.ppq) != 0:
+        if tick % expanded.ticks_per_bar != 0:
             errors.append(f"marker {text!r} is not on a bar boundary")
 
     # Note events: compare exact multisets to the expanded data.

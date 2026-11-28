@@ -9,12 +9,17 @@ from typing import Any, Iterable
 import yaml
 from mido import Message, MetaMessage, MidiFile, MidiTrack, bpm2tempo
 
-BEATS_PER_BAR = 4
 MIDI_PPQ = 480
 MIDI_MIN_PITCH = 40
 MIDI_MAX_PITCH = 79
 # Allow tiny differences from rounded YAML values (e.g. 0.666667 + 2.66667).
 TIME_EPSILON = 1e-4
+
+
+def bar_length_in_beats(time_signature: tuple[int, int]) -> float:
+    """Return the bar length in quarter-note beats."""
+    numerator, denominator = time_signature
+    return numerator * 4 / denominator
 
 
 class TranscriptionError(ValueError):
@@ -71,6 +76,14 @@ class SongData:
     patterns: dict[str, Pattern]
     capo: int = 0
 
+    @property
+    def beats_per_bar(self) -> float:
+        return bar_length_in_beats(self.time_signature)
+
+    @property
+    def ticks_per_bar(self) -> int:
+        return round(self.beats_per_bar * self.ppq)
+
 
 @dataclass(frozen=True)
 class Section:
@@ -123,6 +136,14 @@ class ExpandedVariant:
     tempo_bpm: int
     time_signature: tuple[int, int]
 
+    @property
+    def beats_per_bar(self) -> float:
+        return bar_length_in_beats(self.time_signature)
+
+    @property
+    def ticks_per_bar(self) -> int:
+        return round(self.beats_per_bar * self.ppq)
+
 
 def load_song(patterns_path: Path) -> SongData:
     """Load and validate the pattern file."""
@@ -143,8 +164,9 @@ def load_song(patterns_path: Path) -> SongData:
     if not isinstance(ts, list) or len(ts) != 2:
         raise TranscriptionError("time_signature must be [numerator, denominator]")
     time_signature = (_int(ts[0], "time_signature numerator"), _int(ts[1], "time_signature denominator"))
-    if time_signature != (4, 4):
-        raise TranscriptionError("this tool currently supports 4/4 only")
+    if time_signature[0] <= 0 or time_signature[1] not in (1, 2, 4, 8, 16, 32):
+        raise TranscriptionError(f"unsupported time signature {time_signature[0]}/{time_signature[1]}")
+    bar_beats = bar_length_in_beats(time_signature)
 
     tuning_raw = raw.get("tuning")
     if not isinstance(tuning_raw, list) or len(tuning_raw) != 6:
@@ -187,11 +209,14 @@ def load_song(patterns_path: Path) -> SongData:
 
             if not 0 <= bar < bars:
                 raise TranscriptionError(f"{what}: bar {bar} outside 0..{bars - 1}")
-            if not 0 <= beat < BEATS_PER_BAR:
-                raise TranscriptionError(f"{what}: beat {beat} outside one 4/4 bar")
+            if not 0 <= beat < bar_beats:
+                raise TranscriptionError(
+                    f"{what}: beat {beat} outside one "
+                    f"{time_signature[0]}/{time_signature[1]} bar"
+                )
             if duration <= 0:
                 raise TranscriptionError(f"{what}: duration must be positive")
-            if beat + duration > BEATS_PER_BAR + TIME_EPSILON:
+            if beat + duration > bar_beats + TIME_EPSILON:
                 raise TranscriptionError(f"{what}: note crosses the bar boundary")
             if not 1 <= string <= 6:
                 raise TranscriptionError(f"{what}: string must be 1..6")
@@ -216,7 +241,7 @@ def load_song(patterns_path: Path) -> SongData:
             string_notes.sort(key=lambda n: (n.bar, n.beat))
             previous_end = -1.0
             for note in string_notes:
-                start = note.bar * BEATS_PER_BAR + note.beat
+                start = note.bar * bar_beats + note.beat
                 end = start + note.duration
                 if start < previous_end - TIME_EPSILON:
                     raise TranscriptionError(
@@ -308,15 +333,16 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
     notes: list[ExpandedNote] = []
     markers: list[Marker] = []
     start_bar = 0
+    bar_ticks = song.ticks_per_bar
 
     for section in variant.sections:
-        marker_tick = start_bar * BEATS_PER_BAR * ppq
+        marker_tick = start_bar * bar_ticks
         markers.append(Marker(marker_tick, section.name, start_bar + 1))
         for pattern_name in section.patterns:
             pattern = song.patterns[pattern_name]
             for note in pattern.notes:
                 absolute_bar = start_bar + note.bar
-                start_tick = round((absolute_bar * BEATS_PER_BAR + note.beat) * ppq)
+                start_tick = absolute_bar * bar_ticks + round(note.beat * ppq)
                 duration_ticks = round(note.duration * ppq)
                 notes.append(
                     ExpandedNote(
@@ -332,7 +358,7 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
             start_bar += pattern.bars
 
     total_bars = start_bar
-    total_ticks = total_bars * BEATS_PER_BAR * ppq
+    total_ticks = total_bars * bar_ticks
     if total_bars <= 0:
         raise TranscriptionError(f"variant {key}: expansion produced no bars")
 
@@ -342,7 +368,7 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
                 f"variant {key}: note at bar {note.bar} extends past the end of the file"
             )
     for marker in markers:
-        if marker.tick % (BEATS_PER_BAR * ppq) != 0:
+        if marker.tick % bar_ticks != 0:
             raise TranscriptionError(f"variant {key}: marker {marker.name!r} is not on a bar boundary")
 
     notes.sort(key=lambda n: (n.tick, n.pitch, n.section, n.pattern))
@@ -419,7 +445,7 @@ def write_midi(expanded: ExpandedVariant, song: SongData, output_path: Path) -> 
             Message("note_off", channel=0, note=note.pitch, velocity=0),
         )
 
-    total_ticks = expanded.total_bars * BEATS_PER_BAR * song.ppq
+    total_ticks = expanded.total_bars * expanded.ticks_per_bar
     add(total_ticks, 9, MetaMessage("end_of_track"))
 
     events.sort(key=lambda item: (item[0], item[1], item[2]))
@@ -455,4 +481,4 @@ def build_all(
 
 
 def duration_seconds(expanded: ExpandedVariant) -> float:
-    return expanded.total_bars * BEATS_PER_BAR * 60.0 / expanded.tempo_bpm
+    return expanded.total_bars * expanded.beats_per_bar * 60.0 / expanded.tempo_bpm

@@ -1,0 +1,22 @@
+# Two Beers In — Free Throw
+# Single acoustic-guitar adaptation of the 86-bar original.
+#
+# The source has Intro, Verse, Chorus, Post-Chorus and Outro markers. The
+# Intro Guitar marker is added at the point where the acoustic guitar enters.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 86-bar arrangement (2:17 at 113 BPM).
+    sections:
+      - {name: Intro, patterns: [intro-bass]}
+      - {name: Intro Guitar, patterns: [intro-guitar]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Post-Chorus, patterns: [post-chorus]}
+      - {name: Outro, patterns: [outro]}

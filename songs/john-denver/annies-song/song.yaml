@@ -1,0 +1,28 @@
+title: Annie's Song
+artist: John Denver
+album: "Back Home Again"
+year: 1974
+duration: "3:01"
+arrangement_duration: "2:44"
+tempo_bpm: 146
+time_signature: "3/4"
+tuning: "EADGBE (standard)"
+capo: 7
+game_range: "MIDI 47-76 sounding (written 40-69 + capo 7)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/john-denver-annies-song-tab-s39640"
+  full_band_reference: "https://www.songsterr.com/a/wsa/john-denver-annies-song-full-song-tab-s2629609"
+  source_video: "https://www.youtube.com/watch?v=U8fdh0VazhY"
+  official_audio: "https://www.youtube.com/watch?v=RNOTF-znQyw"
+
+variants:
+  full: "Complete 133-bar solo fingerstyle arrangement, 13 structural markers"
+
+notes:
+  - "Complete 133-bar solo arrangement; the source tab is condensed from the 3:01 original."
+  - "The source is written in G major; capo 7 sounds in the original D major."
+  - "The tab's 120 BPM practice tempo is corrected to 146 BPM to match the official recording."
+  - "Range 47–76 sounding; max six simultaneous notes; no notes were dropped."
+  - "The Songsterr tab is a regular user transcription, not AI-generated."

@@ -10,7 +10,9 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 songs/
 ├── darren-korb/good-riddance/
 ├── elton-john/rocket-man/
+├── free-throw/two-beers-in/
 ├── half-moon-run/full-circle/
+├── john-denver/annies-song/
 └── kristofer-maddigan/
     ├── carnival-kerfuffle/
     ├── die-house/
@@ -35,6 +37,8 @@ Each song folder contains:
 | [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 | [Good Riddance](songs/darren-korb/good-riddance/) | Darren Korb (Hades) | full | Available |
+| [Annie's Song](songs/john-denver/annies-song/) | John Denver | full | Available |
+| [Two Beers In](songs/free-throw/two-beers-in/) | Free Throw | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |

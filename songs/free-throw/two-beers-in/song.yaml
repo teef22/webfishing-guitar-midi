@@ -1,0 +1,27 @@
+title: Two Beers In
+artist: Free Throw
+album: "Those Days Are Gone"
+year: 2014
+duration: "2:16"
+arrangement_duration: "2:17"
+tempo_bpm: 113
+time_signature: "6/8"
+tuning: "Eb4 Bb3 Gb3 B2 Ab2 Eb2 (source tab)"
+capo: 0
+game_range: "MIDI 40-68"
+arrangement: "solo guitar adaptation (acoustic + overdriven parts)"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/free-throw-two-beers-in-tab-s525886"
+  ai_alternate: "https://www.songsterr.com/a/wsa/free-throw-two-beers-in-ai-new-structure-tab-s755839"
+  official_audio: "https://www.youtube.com/watch?v=WftssJYhtqA"
+
+variants:
+  full: "Complete 86-bar solo-guitar adaptation, 8 structural markers"
+
+notes:
+  - "Single acoustic-guitar adaptation of the multi-guitar original; bass, drums and extra guitar layers omitted."
+  - "The first eight bars have no guitar in the source; the bass riff is raised +12 and used as the intro."
+  - "Combines the source acoustic part for intro/verses, the overdriven lead for choruses/post-chorus/outro, and the vocal line."
+  - "Source tuning is Eb4 Bb3 Gb3 B2 Ab2 Eb2; range 40–68; max five simultaneous notes."
+  - "The primary tab is a regular user transcription, not AI-generated; the separate AI tab was not used."
