@@ -1,0 +1,27 @@
+title: Die House
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "1:39"
+arrangement_duration: "1:31"
+tempo_bpm: 160
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-71"
+arrangement: "lead + rhythm guitar"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-die-house-music-sheet-s917780"
+  musescore_reference: "https://musescore.com/wrecker04/scores/4827538"
+  musescore_reference_2: "https://musescore.com/jband-/scores/4790886"
+  source_video: "https://www.youtube.com/watch?v=P3UguXUvECM"
+
+variants:
+  full: "Complete 61-bar lead and rhythm guitar arrangement, 4 structural parts"
+
+notes:
+  - "Lead and rhythm guitar only; bass, drums and vocals omitted."
+  - "The guitar enters at source bar 6; the five-bar intro is omitted."
+  - "Rhythm guitar is thinned to three notes per onset; 59 accompaniment notes were dropped."
+  - "Range 40–71; max six simultaneous notes; no capo."

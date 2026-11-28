@@ -12,6 +12,7 @@ songs/
 ├── half-moon-run/full-circle/
 └── kristofer-maddigan/
     ├── carnival-kerfuffle/
+    ├── die-house/
     ├── dont-deal-with-the-devil/
     ├── floral-fury/
     ├── murine-corps/
@@ -32,6 +33,7 @@ Each song folder contains:
 | [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
+| [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | full | Available |

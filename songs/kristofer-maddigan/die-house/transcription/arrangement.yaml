@@ -1,0 +1,15 @@
+# Die House — Kristofer Maddigan
+# Full 61-bar lead and rhythm guitar arrangement.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full lead and rhythm guitar arrangement
+    description: Complete 61-bar theme (1:31 at 160 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
