@@ -13,6 +13,8 @@ BEATS_PER_BAR = 4
 MIDI_PPQ = 480
 MIDI_MIN_PITCH = 40
 MIDI_MAX_PITCH = 79
+# Allow tiny differences from rounded YAML values (e.g. 0.666667 + 2.66667).
+TIME_EPSILON = 1e-4
 
 
 class TranscriptionError(ValueError):
@@ -189,7 +191,7 @@ def load_song(patterns_path: Path) -> SongData:
                 raise TranscriptionError(f"{what}: beat {beat} outside one 4/4 bar")
             if duration <= 0:
                 raise TranscriptionError(f"{what}: duration must be positive")
-            if beat + duration > BEATS_PER_BAR + 1e-9:
+            if beat + duration > BEATS_PER_BAR + TIME_EPSILON:
                 raise TranscriptionError(f"{what}: note crosses the bar boundary")
             if not 1 <= string <= 6:
                 raise TranscriptionError(f"{what}: string must be 1..6")
@@ -216,7 +218,7 @@ def load_song(patterns_path: Path) -> SongData:
             for note in string_notes:
                 start = note.bar * BEATS_PER_BAR + note.beat
                 end = start + note.duration
-                if start < previous_end - 1e-9:
+                if start < previous_end - TIME_EPSILON:
                     raise TranscriptionError(
                         f"pattern {name}: notes overlap on string {string} "
                         f"at bar {note.bar + 1}, beat {note.beat:g}"
