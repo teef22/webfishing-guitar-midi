@@ -10,7 +10,9 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 songs/
 ├── elton-john/rocket-man/
 ├── half-moon-run/full-circle/
-└── kristofer-maddigan/carnival-kerfuffle/
+└── kristofer-maddigan/
+    ├── carnival-kerfuffle/
+    └── floral-fury/
 ```
 
 Each song folder contains:
@@ -27,6 +29,7 @@ Each song folder contains:
 | [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
+| [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

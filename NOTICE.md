@@ -12,6 +12,9 @@ non-commercial use.
 - **Carnival Kerfuffle** is composed by Kristofer Maddigan for *Cuphead*
   (Studio MDHR). The Songsterr tab is by `mariedront`; the MuseScore solo
   reference belongs to its author. No official score is redistributed.
+- **Floral Fury** is composed by Kristofer Maddigan for *Cuphead* (Studio
+  MDHR). The Songsterr tab is by `dilesttf`; the MuseScore and Ultimate Guitar
+  references belong to their authors. No official score is redistributed.
 - The Full Circle official tab PDF is downloaded from the band's website and is
   not redistributed here. It remains the property of its authors.
 - Reference tabs from Ultimate Guitar, Songsterr and MuseScore remain the

@@ -1,0 +1,28 @@
+title: Floral Fury
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "3:45"
+arrangement_duration: "3:46"
+tempo_bpm: 151
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "F major / D minor"
+game_range: "MIDI 40-79"
+arrangement: "solo guitar reduction (melody + guitar + bass)"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/kristofer-maddigan-floral-fury-cuphead-tab-s2366988"
+  musescore_reference: "https://musescore.com/coxev/scores/4755466"
+  ultimate_guitar_reference: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/cuphead-floral-fury-guitar-pro-2200943"
+
+variants:
+  full: "Complete 142-bar melody, guitar and bass reduction, 9 structural parts"
+
+notes:
+  - "Full 142-bar arrangement; all sections included."
+  - "Intro from the cornet track; melody from Wind C; guitar and bass from the full-band tab."
+  - "Guitar chords thinned to three notes per onset; bass raised +12; high notes folded where needed."
+  - "No horns, piano or drums; not a full-band transcription."
+  - "Source guitar track is in Eb tuning; pitches are re-fingered on standard tuning."
