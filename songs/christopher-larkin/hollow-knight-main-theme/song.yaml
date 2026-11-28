@@ -1,0 +1,28 @@
+title: Hollow Knight - Main Theme
+artist: Christopher Larkin
+game: Hollow Knight
+year: 2017
+duration: "1:36"
+arrangement_duration: "1:28"
+tempo_bpm: 55
+time_signature: "3/4"
+tuning: "EADGBE (standard)"
+capo: 3
+game_range: "MIDI 44-77 sounding (written 41-74 + capo 3)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/arranger-by-lukasz-kapuscinski-hollow-knight-main-theme-tab-s702426"
+  simpler_alternate: "https://www.songsterr.com/a/wsa/ortemiygrr-hollow-knight-main-theme-tab-s1222496"
+  popular_alternate: "https://www.songsterr.com/a/wsa/misc-cartoons-hollow-knight-theme-tab-s472766"
+  official_audio: "https://christopherlarkin.bandcamp.com/track/hollow-knight"
+
+variants:
+  full: "Complete 27-bar solo fingerstyle arrangement, 4 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano and strings are not included."
+  - "The source arrangement uses capo 3; the MIDI stores the sounding pitches."
+  - "All 291 source notes are used; no notes were dropped or folded."
+  - "Range 44–77 sounding; max five simultaneous notes; max fret 10."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

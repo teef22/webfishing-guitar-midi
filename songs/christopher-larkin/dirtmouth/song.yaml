@@ -1,0 +1,28 @@
+title: Dirtmouth
+artist: Christopher Larkin
+game: Hollow Knight
+year: 2017
+duration: "1:55"
+arrangement_duration: "1:46"
+tempo_bpm: 88
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-76"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/hollow-knight-dirthmouth-theme-tab-s519878"
+  simpler_alternate: "https://www.songsterr.com/a/wsa/christopher-larkin-dirtmouth-tab-s2768577"
+  alternate_solo: "https://www.songsterr.com/a/wsa/christopher-larkin-dirtmouth-solo-guitar-arrangement-tab-s6270582"
+  official_audio: "https://christopherlarkin.bandcamp.com/album/hollow-knight-original-soundtrack"
+
+variants:
+  full: "Complete 39-bar solo fingerstyle arrangement, 5 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano and strings are not included."
+  - "The source uses a low-C tuning; the arrangement is re-fingered into standard tuning."
+  - "Eight source notes below the game range are raised one octave; all 388 notes are used."
+  - "Range 40–76; max four simultaneous notes; max fret 12."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

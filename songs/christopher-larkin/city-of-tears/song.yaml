@@ -1,0 +1,29 @@
+title: City of Tears
+artist: Christopher Larkin
+game: Hollow Knight
+year: 2017
+duration: "2:58"
+arrangement_duration: "2:55"
+tempo_bpm: 165
+tempo_change: "90 BPM from bar 101"
+time_signature: "3/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-77"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/hollow-knight-city-of-tears-tab-s1219238"
+  melody_alternate: "https://www.songsterr.com/a/wsa/christopher-larkin-city-of-tears-tab-s1538329"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/qwerty-city-of-tears-tab-s4558694"
+  official_audio: "https://christopherlarkin.bandcamp.com/album/hollow-knight-original-soundtrack"
+
+variants:
+  full: "Complete 133-bar solo fingerstyle arrangement, 9 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano, strings and vocals are omitted."
+  - "Tempo is 165 BPM, slowing to 90 BPM at bar 101."
+  - "All 938 source notes are used; no notes were dropped or folded."
+  - "Range 43–77; max six simultaneous notes; max fret 15."
+  - "The Songsterr source is AI-generated; treat it as a starting point and verify against the original."

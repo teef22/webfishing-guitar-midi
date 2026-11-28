@@ -1,0 +1,17 @@
+# Hollow Knight — Main Theme — Christopher Larkin
+# Solo fingerstyle guitar arrangement, 27 bars.
+#
+# The source has no markers. Section labels are structural phrases.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 27-bar arrangement (1:28 at 55 BPM).
+    sections:
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Arpeggio, patterns: [arpeggio]}
+      - {name: Outro, patterns: [outro]}

@@ -1,0 +1,19 @@
+# Dirtmouth — Christopher Larkin (Hollow Knight)
+# Solo fingerstyle guitar arrangement, 39 bars.
+#
+# The source has no markers. Section labels are structural 8-bar phrases,
+# with a 7-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 39-bar arrangement (1:46 at 88 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Outro, patterns: [outro]}

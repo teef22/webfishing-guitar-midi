@@ -1,0 +1,23 @@
+# City of Tears — Christopher Larkin (Hollow Knight)
+# Solo fingerstyle guitar arrangement, 133 bars.
+#
+# The source has no markers. Section labels are structural 16-bar blocks,
+# with a slower section at bar 101 and a short outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 133-bar arrangement (2:55 with tempo change).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Slow, patterns: [slow]}
+      - {name: Finale, patterns: [finale]}
+      - {name: Outro, patterns: [outro]}
