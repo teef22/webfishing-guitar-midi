@@ -1,0 +1,26 @@
+title: Winner Takes All
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "2:12"
+arrangement_duration: "2:02"
+tempo_bpm: 138
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-79"
+arrangement: "lead guitar + bass"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-winner-takes-all-music-tab-s1508498"
+  source_video: "https://www.youtube.com/watch?v=uDcpSJIdx5g"
+
+variants:
+  full: "Complete 70-bar lead-guitar and bass arrangement, 5 structural parts"
+
+notes:
+  - "Lead guitar and bass only; drums and vocals omitted."
+  - "The source guitar enters at bar 6; the five-bar intro and one-bar outro are omitted."
+  - "High guitar notes are folded down; bass is raised +12."
+  - "One note was dropped to keep a playable voicing; range 42–79; max four voices."
+  - "The public Songsterr tab is AI-generated; verify against the original track."

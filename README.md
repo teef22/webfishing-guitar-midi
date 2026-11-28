@@ -14,7 +14,8 @@ songs/
     ├── carnival-kerfuffle/
     ├── dont-deal-with-the-devil/
     ├── floral-fury/
-    └── murine-corps/
+    ├── murine-corps/
+    └── winner-takes-all/
 ```
 
 Each song folder contains:
@@ -34,6 +35,7 @@ Each song folder contains:
 | [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | full | Available |
+| [Winner Takes All](songs/kristofer-maddigan/winner-takes-all/) | Kristofer Maddigan (Cuphead) | full | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

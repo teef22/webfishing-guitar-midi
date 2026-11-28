@@ -1,0 +1,16 @@
+# Winner Takes All — Kristofer Maddigan
+# Full 70-bar lead-guitar and bass arrangement.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full lead-guitar and bass arrangement
+    description: Complete 70-bar theme (2:02 at 138 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
