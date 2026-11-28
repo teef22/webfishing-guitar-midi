@@ -1,0 +1,28 @@
+title: Carnival Kerfuffle
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "4:00"
+arrangement_duration: "3:58"
+tempo_bpm: 210
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "C minor / E-flat major"
+game_range: "MIDI 40-79"
+arrangement: "solo guitar reduction (lead + bass)"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-carnival-kerfuffle-music-tab-s917950"
+  musescore_reference: "https://musescore.com/user/79422307/scores/12004954"
+  official_chart_sample: "https://cupheadnotes.com/pdf/professional-chart-sample.pdf"
+
+variants:
+  full: "Complete 208-bar lead + bass reduction, 13 structural parts"
+
+notes:
+  - "Full 208-bar arrangement; all sections included."
+  - "Lead guitar melody plus bass line; no horns, piano or drums."
+  - "High lead notes folded down an octave where needed; bass raised +12."
+  - "Tempo 210 BPM; official chart marks Fast Swing h=105."
+  - "Not a note-for-note copy of the MuseScore guitar-solo arrangement."

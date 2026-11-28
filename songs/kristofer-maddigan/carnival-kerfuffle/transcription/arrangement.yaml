@@ -1,0 +1,24 @@
+# Carnival Kerfuffle — Kristofer Maddigan
+# Full 208-bar solo-guitar reduction.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar reduction
+    description: Complete 208-bar lead guitar and bass reduction (3:58 at 210 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Part 7, patterns: [part-7]}
+      - {name: Part 8, patterns: [part-8]}
+      - {name: Part 9, patterns: [part-9]}
+      - {name: Part 10, patterns: [part-10]}
+      - {name: Part 11, patterns: [part-11]}
+      - {name: Part 12, patterns: [part-12]}
+      - {name: Part 13, patterns: [part-13]}
