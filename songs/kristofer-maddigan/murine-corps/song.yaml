@@ -1,0 +1,28 @@
+title: Murine Corps
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "4:10"
+arrangement_duration: "4:10"
+tempo_bpm: 142
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "C major / A minor"
+game_range: "MIDI 40-75"
+arrangement: "complete guitar track"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-murine-corps-music-tab-s917984"
+  musescore_reference: "https://musescore.com/user/28282242/scores/5305742"
+  musescore_piano_reference: "https://musescore.com/user/34616497/scores/6263898"
+  official_score_reference: "https://cupheadnotes.com/"
+
+variants:
+  full: "Complete 148-bar guitar track, 10 structural parts"
+
+notes:
+  - "Complete 148-bar guitar track; no bass, horns or drums."
+  - "The only public structured source is AI-generated; verify against the recording."
+  - "Range 40–75; max six simultaneous notes; no capo."
+  - "Not a note-for-note official transcription."

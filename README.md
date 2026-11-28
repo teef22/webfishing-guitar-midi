@@ -12,7 +12,8 @@ songs/
 ├── half-moon-run/full-circle/
 └── kristofer-maddigan/
     ├── carnival-kerfuffle/
-    └── floral-fury/
+    ├── floral-fury/
+    └── murine-corps/
 ```
 
 Each song folder contains:
@@ -30,6 +31,7 @@ Each song folder contains:
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
+| [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | full | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 
