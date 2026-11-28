@@ -2,18 +2,14 @@
 
 Fan-made, single-guitar MIDI transcriptions for the Webfishing guitar.
 
-This repo turns official tabs and sheet music into `.mid` files that work with Webfishing guitar players/mods. Each song keeps its sources, transcription notes, and playable variants together, so the result is reproducible and easy to check.
+This repo turns official tabs, sheet music and credited solo arrangements into `.mid` files that work with Webfishing guitar players/mods. Each song keeps its sources, transcription notes, and playable variants together, so the result is reproducible and easy to check.
 
 ## Contents
 
 ```text
 songs/
-└── half-moon-run/
-    └── full-circle/
-        ├── README.md          # sources, section map, usage notes
-        ├── midi/              # .mid variants
-        ├── sources/           # official tab links, credits
-        └── transcription/     # patterns and song arrangement
+├── elton-john/rocket-man/
+└── half-moon-run/full-circle/
 ```
 
 Each song folder contains:
@@ -28,8 +24,9 @@ Each song folder contains:
 | Song | Artist | Variants | Status |
 |---|---|---|---|
 | [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
+| [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 
-See each song's `README.md` for its sources, section map and transcription notes. The official source PDFs are linked, not redistributed.
+See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 
 ## MIDI variants
 
@@ -39,6 +36,8 @@ See each song's `README.md` for its sources, section map and transcription notes
 | `.short.mid` | Official/condensed arrangement; quick performance |
 | `.loop-verse.mid` | Seamless verse loop for background play |
 | `.loop-chorus.mid` | Seamless chorus loop |
+
+Each song lists its available variants in its README; not every song has every suffix.
 
 All files are single acoustic-guitar arrangements. Vocals, bass, drums, and lead solos are omitted unless a song README says otherwise. Notes are kept within the game's MIDI 40–79 range. Section names are stored as MIDI marker events — MIDI has no literal comments or blank lines.
 
@@ -95,4 +94,4 @@ See [`docs/midi-conventions.md`](docs/midi-conventions.md) and [`docs/transcript
 
 ## Legal
 
-Fan-made, non-commercial transcriptions for personal use. Song compositions and official tabs remain the property of their respective artists/authors. This repo is not affiliated with Webfishing, GDWeave, GDPatch, or any listed mod/tool. Source links and credits are kept in each song folder.
+Fan-made, non-commercial transcriptions for personal use. Song compositions, official tabs and source arrangements remain the property of their respective artists/authors. This repo is not affiliated with Webfishing, GDWeave, GDPatch, or any listed mod/tool. Source links and credits are kept in each song folder.

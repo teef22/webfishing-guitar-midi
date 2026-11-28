@@ -1,0 +1,28 @@
+title: Rocket Man
+full_title: "Rocket Man (I Think It's Going to Be a Long, Long Time)"
+artist: Elton John
+album: "Honky Château"
+year: 1972
+duration: "4:41"
+arrangement_duration: "3:43"
+tempo_bpm: 140
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 3
+game_range: "MIDI 43-72 sounding (written 40-69 + capo 3)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/elton-john-nicolas-olivero-guitarra-rocket-man-fingerstyle-tab-s6127582"
+  source_video: "https://www.youtube.com/watch?v=UPxDXi_Xq0c"
+  full_song_reference: "https://www.songsterr.com/a/wsa/elton-john-rocket-man-i-think-its-going-to-be-a-long-long-time-tab-s10587"
+  full_band_midi_checked: "https://bitmidi.com/rocket-man-2-mid"
+
+variants:
+  full: "Complete 130-bar fingerstyle arrangement, 8 structural parts"
+
+notes:
+  - "Complete 3:43 fingerstyle cover; the studio version is 4:41."
+  - "Source tab uses capo 3; MIDI stores sounding pitches (+3), so it plays in the original key without a capo."
+  - "Section labels are structural parts, not lyric markers."
+  - "No vocals, bass or drums; max six simultaneous notes."

@@ -5,12 +5,16 @@ non-commercial use.
 
 - **Full Circle** is written and performed by Half Moon Run. The composition,
   recording and official guitar tab remain © Half Moon Run.
-- The official tab PDF is downloaded from the band's website and is not
-  redistributed here. It remains the property of its authors.
+- **Rocket Man** is written by Elton John and Bernie Taupin and performed by
+  Elton John. The solo fingerstyle arrangement used as the source is by
+  Nicolás Olivero; the MIDI here is a fan adaptation. No official tab is
+  included.
+- The Full Circle official tab PDF is downloaded from the band's website and is
+  not redistributed here. It remains the property of its authors.
 - Reference tabs from Ultimate Guitar, Songsterr and MuseScore remain the
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
-- This project is not affiliated with or endorsed by Half Moon Run,
+- This project is not affiliated with or endorsed by Half Moon Run, Elton John,
   Webfishing, GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
