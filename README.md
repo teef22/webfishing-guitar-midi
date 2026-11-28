@@ -8,6 +8,7 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 
 ```text
 songs/
+├── darren-korb/good-riddance/
 ├── elton-john/rocket-man/
 ├── half-moon-run/full-circle/
 └── kristofer-maddigan/
@@ -33,6 +34,7 @@ Each song folder contains:
 |---|---|---|---|
 | [Full Circle](songs/half-moon-run/full-circle/) | Half Moon Run | full, short, loop-verse, loop-chorus | Available |
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
+| [Good Riddance](songs/darren-korb/good-riddance/) | Darren Korb (Hades) | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |

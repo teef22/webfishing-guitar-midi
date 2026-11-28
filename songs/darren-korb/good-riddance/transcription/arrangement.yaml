@@ -1,0 +1,31 @@
+# Good Riddance — Darren Korb (Hades)
+# Full 110-bar solo steel-string guitar arrangement.
+#
+# The source tab has Intro, Verse, Variation and Bridge markers. The markers
+# below also name the repeat passes and the final section so the long form is
+# easy to practise.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 110-bar theme (2:54 at 152 BPM).
+    sections:
+      - {name: Intro, patterns: [main-riff]}
+      - {name: Verse, patterns: [main-riff]}
+      - {name: Variation, patterns: [variation]}
+      - {name: Ending 1, patterns: [ending-1]}
+      - {name: Intro 2, patterns: [main-riff]}
+      - {name: Verse 2, patterns: [main-riff]}
+      - {name: Variation 2, patterns: [variation]}
+      - {name: Ending 2, patterns: [ending-2]}
+      - {name: Bridge 1, patterns: [bridge-main, bridge-turn]}
+      - {name: Bridge 2, patterns: [bridge-main, bridge-turn]}
+      - {name: Bridge 3, patterns: [bridge-main, bridge-turn]}
+      - {name: Bridge 4, patterns: [bridge-main, bridge-last]}
+      - {name: Transition, patterns: [transition]}
+      - {name: Final theme, patterns: [main-riff, main-riff, final-tag]}
+      - {name: Final variation, patterns: [final-variation]}
+      - {name: Ending, patterns: [ending-final]}

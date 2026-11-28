@@ -1,0 +1,29 @@
+title: Good Riddance
+artist: Darren Korb
+game: Hades
+year: 2020
+duration: "3:00"
+arrangement_duration: "2:54"
+tempo_bpm: 152
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-68"
+arrangement: "solo steel-string guitar"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/hades-ost-good-riddance-tab-s474165"
+  ultimate_guitar_reference: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/hades-good-riddance-tabs-3362015"
+  musescore_reference: "https://musescore.com/user/36380945/scores/6408098"
+  source_video: "https://www.youtube.com/watch?v=aTg6y2l4duk"
+  composer_tutorial: "https://www.youtube.com/watch?v=dnq8dZYH_tg"
+
+variants:
+  full: "Complete 110-bar solo-guitar arrangement, 16 structural markers"
+
+notes:
+  - "Solo steel-string guitar; vocals, bass, drums and effects omitted."
+  - "The source tab's repeats are expanded from 73 written bars to 110 bars."
+  - "All 275 written notes are used; no notes were dropped or folded."
+  - "Range 43–68; max four simultaneous notes; max fret 10."
+  - "The Songsterr tab is a regular user transcription, not AI-generated."
