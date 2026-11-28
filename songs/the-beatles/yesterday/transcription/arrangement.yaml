@@ -1,0 +1,21 @@
+# Yesterday — The Beatles
+# Solo fingerstyle guitar arrangement, 48 bars.
+#
+# The source has no markers. Section labels are structural 8-bar blocks,
+# not lyric markers. The arrangement is in G major, a whole step above
+# the original F-major recording, and uses 96 BPM.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 48-bar arrangement (2:00 at 96 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}

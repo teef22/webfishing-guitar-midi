@@ -1,0 +1,30 @@
+title: Yesterday
+artist: The Beatles
+album: "Help!"
+year: 1965
+duration: "2:05"
+arrangement_duration: "2:00"
+tempo_bpm: 96
+time_signature: "4/4"
+key: "G major (source; original F major)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-67"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/the-beatles-yesterday-fingerstyle-tab-s3134465"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/the-beatles-yesterday-fingerstyle-by-yuri-volkov-tab-s397970"
+  official_sheet: "https://www.musicnotes.com/sheetmusic/the-beatles/yesterday/MN0101965"
+  official_audio: "https://www.youtube.com/watch?v=NrgmdOz227I"
+
+variants:
+  full: "Complete 48-bar solo fingerstyle arrangement, 6 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original vocals and strings are omitted."
+  - "The source arrangement is in G major, a whole step above the original F major."
+  - "The source tab's 90 BPM is corrected to 96 BPM to match the official recording and sheet."
+  - "All 454 source notes are used; no notes were dropped or folded."
+  - "Range 40–67; max three simultaneous notes; max fret 4."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

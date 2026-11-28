@@ -60,6 +60,10 @@ non-commercial use.
   (Team Cherry). The Songsterr solo arrangement is by `nemyr42`; the 5hubee
   copy was checked but not used, and the Sheet Music Boss edition was used only
   as a key and meter reference. No official score is redistributed.
+- **Yesterday** is written by John Lennon and Paul McCartney and performed by
+  The Beatles. The Songsterr fingerstyle arrangement is by `MARTiAN88`; the
+  shorter Yuri Volkov arrangement and the classical alternates were not used.
+  No official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -94,9 +98,10 @@ non-commercial use.
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
-  John Denver’s estate, Free Throw, CD Projekt Red, Konami, Valve, Naughty Dog,
-  Sony Interactive Entertainment, Team Cherry, Studio MDHR, Supergiant Games,
-  Webfishing, GDWeave, GDPatch, or any listed mod/tool.
+  John Denver’s estate, The Beatles, Apple Corps, Free Throw, CD Projekt Red,
+  Konami, Valve, Naughty Dog, Sony Interactive Entertainment, Team Cherry,
+  Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed
+  mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights
