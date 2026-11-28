@@ -11,7 +11,7 @@ From the repo root, read `AGENTS.md`, `docs/transcription-workflow.md` and `docs
 
 1. **Source** — prefer an official tab or sheet music. Record URL, access date and SHA-256 in `sources/README.md`; keep the PDF out of git.
 2. **Form** — map intro/verse/chorus/interlude/outro, bar counts and repeats. Cross-check against a full-song reference; do not guess.
-3. **Patterns** — encode `[bar, beat, duration, string, fret, velocity]` in `transcription/patterns.yaml`. String 1 = high E, string 6 = low E.
+3. **Patterns** — encode `[bar, beat, duration, string, fret, velocity]` in `transcription/patterns.yaml`. String 1 = high E, string 6 = low E. If the source uses a capo, add `capo: N` at the top.
 4. **Arrangement** — define sections and variants in `arrangement.yaml`; put markers at section starts.
 5. **Build** — `make build` (also refreshes `SHA256SUMS`).
 6. **Verify** — `make verify` and `make test`; fix every error.

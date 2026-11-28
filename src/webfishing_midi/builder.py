@@ -46,8 +46,8 @@ class PatternNote:
     fret: int
     velocity: int
 
-    def pitch(self, tuning: tuple[int, ...]) -> int:
-        return tuning[self.string - 1] + self.fret
+    def pitch(self, tuning: tuple[int, ...], capo: int = 0) -> int:
+        return tuning[self.string - 1] + self.fret + capo
 
 
 @dataclass(frozen=True)
@@ -67,6 +67,7 @@ class SongData:
     ppq: int
     tuning: tuple[int, ...]
     patterns: dict[str, Pattern]
+    capo: int = 0
 
 
 @dataclass(frozen=True)
@@ -149,6 +150,9 @@ def load_song(patterns_path: Path) -> SongData:
     tuning = tuple(_int(v, "tuning pitch") for v in tuning_raw)
     if any(not 0 <= p <= 127 for p in tuning):
         raise TranscriptionError("tuning pitches must be valid MIDI notes")
+    capo = _int(raw.get("capo", 0), "capo")
+    if not 0 <= capo <= 12:
+        raise TranscriptionError("capo must be 0..12")
 
     patterns_raw = raw.get("patterns")
     if not isinstance(patterns_raw, dict) or not patterns_raw:
@@ -194,7 +198,7 @@ def load_song(patterns_path: Path) -> SongData:
             if not 0 <= velocity <= 127:
                 raise TranscriptionError(f"{what}: velocity must be 0..127")
 
-            pitch = tuning[string - 1] + fret
+            pitch = tuning[string - 1] + fret + capo
             if not MIDI_MIN_PITCH <= pitch <= MIDI_MAX_PITCH:
                 raise TranscriptionError(
                     f"{what}: pitch {pitch} outside Webfishing range "
@@ -230,6 +234,7 @@ def load_song(patterns_path: Path) -> SongData:
         ppq=MIDI_PPQ,
         tuning=tuning,
         patterns=patterns,
+        capo=capo,
     )
 
 
@@ -315,7 +320,7 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
                     ExpandedNote(
                         tick=start_tick,
                         duration_ticks=duration_ticks,
-                        pitch=note.pitch(song.tuning),
+                        pitch=note.pitch(song.tuning, song.capo),
                         velocity=note.velocity,
                         section=section.name,
                         pattern=pattern_name,

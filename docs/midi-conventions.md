@@ -28,8 +28,9 @@ Variants:
 
 - Single acoustic-guitar arrangement; no drums, vocals or bass.
 - Pitches stay within MIDI 40–79 (E2–G5), the game's range.
-- Max six simultaneous notes; current transcriptions are monophonic.
-- Eighth-note durations are 0.5 quarter-note beats; the final note is held.
+- Max six simultaneous notes; chords must stay within the six strings.
+- Durations follow the source; an eighth note is 0.5 quarter-note beats. The final note is held.
+- Optional `capo: N` in `patterns.yaml` adds N semitones to the sounding pitch; stored frets remain the source-tab positions.
 - Velocity is approximate: accented first note of each bar, softer following notes.
 
 ## Markers and comments
