@@ -1,0 +1,27 @@
+title: The Last of Us - Main Theme
+artist: Gustavo Santaolalla
+game: The Last of Us
+year: 2013
+duration: "3:05"
+arrangement_duration: "3:05"
+tempo_bpm: 76
+time_signature: "6/8 (source has 1/4 and 2/4 bars)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-74"
+arrangement: "solo classical/fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/gustavo-santaolalla-the-last-of-us-main-theme-tab-s885164"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/gustavo-santaolalla-the-last-of-us-main-theme-tab-s493171"
+  official_audio: "https://www.youtube.com/watch?v=Pt1pOY3_W64"
+
+variants:
+  full: "Complete 78-bar solo-guitar arrangement, 8 structural markers"
+
+notes:
+  - "Solo classical/fingerstyle guitar; the original score's other instruments are omitted."
+  - "The source has 1/4 and 2/4 transition bars and tempo changes; this arrangement uses constant 6/8 at 76 BPM."
+  - "Short bars are padded by holding their final chord; twelve fret-16 notes are re-fingered within 15 frets."
+  - "Range 40–74; max six simultaneous notes; standard tuning."
+  - "The primary tab is a regular user transcription, not AI-generated."

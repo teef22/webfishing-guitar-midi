@@ -1,0 +1,28 @@
+title: Theme of Laura
+artist: Akira Yamaoka
+game: Silent Hill 2
+year: 2001
+duration: "3:24"
+arrangement_duration: "3:15"
+tempo_bpm: 102
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-76"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/akira-yamaoka-theme-of-laura-tab-s20730"
+  official_audio: "https://www.youtube.com/watch?v=td3P1-cfZ4E"
+  solo_cover_reference: "https://www.youtube.com/watch?v=ATo7vweUzeU"
+
+variants:
+  full: "Complete 83-bar solo-guitar arrangement, 8 source markers"
+
+notes:
+  - "Solo guitar adaptation; bass, drums, synths and additional guitar layers omitted."
+  - "Uses the acoustic guitar and lead melody for the main theme, and the jazz guitar part for the bridges and outro."
+  - "The lead melody is prioritised; 19 accompaniment notes and 2 lead notes were omitted to stay within six strings."
+  - "Lead notes that crossed a bar line are clipped at the bar end."
+  - "Range 40–76; max six simultaneous notes; standard tuning."
+  - "The primary tab is a regular user transcription, not AI-generated."

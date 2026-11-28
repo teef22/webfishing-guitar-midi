@@ -1,0 +1,27 @@
+title: Snake Eater
+artist: Norihiko Hibino
+performer: Cynthia Harrell
+game: "Metal Gear Solid 3: Snake Eater"
+year: 2004
+duration: "2:57"
+arrangement_duration: "2:51"
+tempo_bpm: 90
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-76"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cynthia-harrell-snake-eater-metal-gear-solid-tab-s381874"
+  official_audio: "https://www.youtube.com/watch?v=m2OR_JaXDaM"
+
+variants:
+  full: "Complete 64-bar solo-guitar arrangement, 6 structural markers"
+
+notes:
+  - "Solo guitar adaptation; bass, drums, orchestra, choir and piano omitted."
+  - "Combines the overdriven guitar track with the alto-sax vocal line; 305 doubled inner guitar notes were omitted to keep six strings."
+  - "The source's five-bar 103 BPM intro and 2/4 transition bar are normalized to 4/4 at 90 BPM; the final vocal note of the 2/4 bar is held."
+  - "Range 42–76; max six simultaneous notes; standard tuning."
+  - "The primary tab is a regular user transcription, not AI-generated; AI guitar arrangements were not used."

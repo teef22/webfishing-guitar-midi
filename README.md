@@ -8,11 +8,16 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 
 ```text
 songs/
+├── akira-yamaoka/theme-of-laura/
 ├── darren-korb/good-riddance/
 ├── elton-john/rocket-man/
 ├── free-throw/two-beers-in/
+├── gustavo-santaolalla/the-last-of-us-main-theme/
 ├── half-moon-run/full-circle/
 ├── john-denver/annies-song/
+├── jonathan-coulton/still-alive/
+├── marcin-przybylowicz/the-wolven-storm/
+├── norihiko-hibino/snake-eater/
 └── kristofer-maddigan/
     ├── carnival-kerfuffle/
     ├── die-house/
@@ -39,6 +44,11 @@ Each song folder contains:
 | [Good Riddance](songs/darren-korb/good-riddance/) | Darren Korb (Hades) | full | Available |
 | [Annie's Song](songs/john-denver/annies-song/) | John Denver | full | Available |
 | [Two Beers In](songs/free-throw/two-beers-in/) | Free Throw | full | Available |
+| [The Wolven Storm](songs/marcin-przybylowicz/the-wolven-storm/) | Marcin Przybyłowicz (The Witcher 3) | full | Available |
+| [Snake Eater](songs/norihiko-hibino/snake-eater/) | Norihiko Hibino (Metal Gear Solid 3) | full | Available |
+| [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | full | Available |
+| [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | full | Available |
+| [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |

@@ -15,6 +15,26 @@ non-commercial use.
 - **Two Beers In** is by Free Throw, from *Those Days Are Gone* (2014). The
   Songsterr multi-track tab is by `Alex Robinson`; the separate AI alternate is
   by `Pavel558` and was not used. No official score is redistributed.
+- **The Wolven Storm** is composed by Marcin Przybyłowicz for *The Witcher 3:
+  Wild Hunt* (CD Projekt Red) and performed by Emma Hiddleston as Priscilla.
+  The Songsterr solo arrangement is by `Ikuinenonni`; the full-song reference
+  is by `Albert Gyorfi`. No official score is redistributed.
+- **Snake Eater** is written by Norihiko Hibino for *Metal Gear Solid 3: Snake
+  Eater* (Konami) and performed by Cynthia Harrell; the game’s score is by
+  Harry Gregson-Williams. The Songsterr multi-track tab is by `Samuel Correns`;
+  AI guitar arrangements were not used. No official score is redistributed.
+- **Still Alive** is written by Jonathan Coulton for *Portal* (Valve) and
+  performed by Ellen McLain as GLaDOS. The Songsterr fingerstyle arrangement is
+  by `Anthony Ventura`; the standard-tuning derivative is by `Trident2` and was
+  not used. No official score is redistributed.
+- **The Last of Us - Main Theme** is composed by Gustavo Santaolalla for *The
+  Last of Us* (Naughty Dog / Sony Interactive Entertainment). The Songsterr
+  classical-guitar arrangement is by `Ivan804`; the alternate arrangement is by
+  `Darr` and was not used. No official score is redistributed.
+- **Theme of Laura** is composed by Akira Yamaoka for *Silent Hill 2* (Konami /
+  Team Silent). The Songsterr multi-track tab is by `Arman Duiseyev`; the solo
+  cover reference is by William Saffier Geesdorf. No official score is
+  redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -49,7 +69,8 @@ non-commercial use.
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
-  John Denver’s estate, Free Throw, Studio MDHR, Supergiant Games, Webfishing,
+  John Denver’s estate, Free Throw, CD Projekt Red, Konami, Valve, Naughty Dog,
+  Sony Interactive Entertainment, Studio MDHR, Supergiant Games, Webfishing,
   GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It

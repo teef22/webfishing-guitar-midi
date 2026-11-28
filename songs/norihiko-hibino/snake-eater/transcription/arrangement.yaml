@@ -1,0 +1,20 @@
+# Snake Eater — Norihiko Hibino (Metal Gear Solid 3)
+# Solo guitar adaptation of the 64-bar original.
+#
+# The source tab marks Intro, Verse 1, Chorus, Verse 2, Chorus and Outro.
+# The arrangement uses those markers; the 2/4 transition bar is padded to 4/4.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 64-bar arrangement (2:51 at 90 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Outro, patterns: [outro]}

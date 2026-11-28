@@ -1,0 +1,21 @@
+# The Last of Us — Main Theme — Gustavo Santaolalla
+# Solo classical/fingerstyle guitar arrangement, 78 bars.
+#
+# The source has no markers. Section labels follow the repeated theme blocks.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 78-bar arrangement (3:05 at 76 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Main Theme, patterns: [main-theme]}
+      - {name: Variation 1, patterns: [variation-1]}
+      - {name: Variation 2, patterns: [variation-2]}
+      - {name: Main Theme 2, patterns: [main-theme-2]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Main Theme 3, patterns: [main-theme-3]}
+      - {name: Outro, patterns: [outro]}

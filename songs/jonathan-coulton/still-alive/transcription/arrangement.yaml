@@ -1,0 +1,23 @@
+# Still Alive — Jonathan Coulton (Portal)
+# Solo fingerstyle guitar arrangement, 88 bars.
+#
+# The source tab marks verses, choruses and an ending; those markers are kept.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 88-bar fingerstyle cover (3:07 at 113 BPM).
+    sections:
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Verse 4, patterns: [verse-4]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Verse 5, patterns: [verse-5]}
+      - {name: Verse 6, patterns: [verse-6]}
+      - {name: Chorus 3, patterns: [chorus-3]}
+      - {name: Ending, patterns: [ending]}

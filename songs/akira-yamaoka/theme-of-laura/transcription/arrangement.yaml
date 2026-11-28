@@ -1,0 +1,22 @@
+# Theme of Laura — Akira Yamaoka (Silent Hill 2)
+# Solo guitar adaptation, 83 bars.
+#
+# The source markers are Intro, Theme 1, Bridge 1–3, Theme 2, Theme 1 and
+# Outro. The second Theme 1 is labelled "Theme 1 (reprise)" for a unique marker.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 83-bar arrangement (3:15 at 102 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Bridge 1, patterns: [bridge-1]}
+      - {name: Bridge 2, patterns: [bridge-2]}
+      - {name: Bridge 3, patterns: [bridge-3]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Theme 1 (reprise), patterns: [theme-1-reprise]}
+      - {name: Outro, patterns: [outro]}

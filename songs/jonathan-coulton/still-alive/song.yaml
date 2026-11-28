@@ -1,0 +1,29 @@
+title: Still Alive
+artist: Jonathan Coulton
+performer: Ellen McLain
+game: Portal
+year: 2007
+duration: "3:05"
+arrangement_duration: "3:07"
+tempo_bpm: 113
+time_signature: "4/4"
+tuning: "E B Gb D A E (third string down a semitone)"
+capo: 0
+game_range: "MIDI 45-71"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/jonathan-coulton-still-alive-fingerstyle-tab-s82579"
+  standard_tuning_version: "https://www.songsterr.com/a/wsa/jonathan-coulton-still-alive-fingerstyle-standard-tuning-version-tab-s5423258"
+  source_video: "https://www.youtube.com/watch?v=VF7c7qVfOoI"
+  official_audio: "https://www.youtube.com/watch?v=Y6ljFaKRTrI"
+
+variants:
+  full: "Complete 88-bar solo fingerstyle arrangement, 10 source markers"
+
+notes:
+  - "Solo fingerstyle guitar; vocals, bass, drums and percussion omitted."
+  - "The source tab tunes the third string down a semitone to Gb; the MIDI stores sounding pitches."
+  - "A separate standard-tuning version differs in four notes and was not used."
+  - "Range 45–71; max three simultaneous notes; all 975 source notes used."
+  - "The source arrangement is a regular user transcription, not AI-generated."

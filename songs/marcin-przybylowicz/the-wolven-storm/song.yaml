@@ -1,0 +1,30 @@
+title: The Wolven Storm
+subtitle: Priscilla's Song
+artist: Marcin Przybyłowicz
+performer: Emma Hiddleston
+game: "The Witcher 3: Wild Hunt"
+year: 2015
+duration: "3:18"
+arrangement_duration: "2:28"
+tempo_bpm: 76
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 45-72"
+arrangement: "solo classical/fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/ikuinenonni-the-witcher-3-the-wolven-storm-priscillas-song-tab-s466316"
+  source_video: "https://www.youtube.com/watch?v=F2VxWuMUi3o"
+  official_audio: "https://www.youtube.com/watch?v=3ukCLUdzbUs"
+  full_song_reference: "https://www.songsterr.com/a/wsa/albert-gyorfi-priscillas-song-wolven-storm-from-the-witcher-3-wild-hunt-tab-s400225"
+
+variants:
+  full: "Complete 47-bar solo-guitar arrangement, 6 structural sections"
+
+notes:
+  - "Solo classical/fingerstyle guitar; vocals, lute and orchestra omitted."
+  - "The source is a 2:37 classical-guitar cover; the original track is 3:18."
+  - "The source tab has no markers; section labels are structural 8-bar blocks, with a 7-bar outro."
+  - "Range 45–72; max four simultaneous notes; standard tuning; no capo."
+  - "The Songsterr arrangement is a regular user transcription, not AI-generated."

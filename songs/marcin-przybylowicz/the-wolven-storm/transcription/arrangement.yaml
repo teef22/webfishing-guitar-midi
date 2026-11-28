@@ -1,0 +1,20 @@
+# The Wolven Storm — Marcin Przybyłowicz (The Witcher 3)
+# Solo classical/fingerstyle guitar arrangement, 47 bars.
+#
+# The source tab has no markers. Section labels are structural 8-bar blocks;
+# the outro is seven bars, with the final bar empty in the source.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo-guitar arrangement
+    description: Complete 47-bar classical-guitar cover (2:28 at 76 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Outro, patterns: [outro]}
