@@ -122,13 +122,28 @@ def verify_midi(path: Path, expanded: ExpandedVariant, song: SongData) -> tuple[
     total_ticks = expanded.total_bars * expanded.ticks_per_bar
 
     # Tempo and time signature.
-    tempos = [msg for _tick, msg in messages if msg.type == "set_tempo"]
-    if not tempos:
-        errors.append("no tempo event")
+    expected_tempos = [(0, expanded.tempo_bpm)] + [
+        ((bar - 1) * expanded.ticks_per_bar, bpm)
+        for bar, bpm in expanded.tempo_changes
+    ]
+    actual_tempos = [
+        (tick, tempo2bpm(msg.tempo))
+        for tick, msg in messages
+        if msg.type == "set_tempo"
+    ]
+    if len(actual_tempos) != len(expected_tempos):
+        errors.append(
+            f"tempo events differ: expected {expected_tempos}, got {actual_tempos}"
+        )
     else:
-        bpm = tempo2bpm(tempos[0].tempo)
-        if abs(bpm - song.tempo_bpm) > 0.01:
-            errors.append(f"tempo is {bpm:.3f} BPM, expected {song.tempo_bpm}")
+        for (actual_tick, actual_bpm), (expected_tick, expected_bpm) in zip(
+            actual_tempos, expected_tempos
+        ):
+            if actual_tick != expected_tick or abs(actual_bpm - expected_bpm) > 0.01:
+                errors.append(
+                    f"tempo event differs: expected {expected_tick} ticks at "
+                    f"{expected_bpm} BPM, got {actual_tick} ticks at {actual_bpm:.3f} BPM"
+                )
 
     time_signatures = [msg for _tick, msg in messages if msg.type == "time_signature"]
     if not time_signatures:

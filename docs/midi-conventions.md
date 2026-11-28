@@ -20,7 +20,7 @@ Variants:
 - Standard MIDI File, format 1, one track.
 - 480 PPQ.
 - Time signature stored per song; 4/4, 3/4, 6/8 and other simple or compound meters are supported.
-- Tempo stored in the file; song-specific.
+- Tempo stored in the file; song-specific. Optional bar-boundary tempo changes are supported.
 - Channel 0, program 25 (acoustic steel guitar) for general MIDI playback.
 - 3 MB maximum (the Webfishing MIDI Player limit).
 

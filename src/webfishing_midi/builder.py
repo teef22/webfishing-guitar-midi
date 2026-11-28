@@ -75,6 +75,8 @@ class SongData:
     tuning: tuple[int, ...]
     patterns: dict[str, Pattern]
     capo: int = 0
+    # (1-based bar, BPM) changes after the initial tempo.
+    tempo_changes: tuple[tuple[int, int], ...] = ()
 
     @property
     def beats_per_bar(self) -> float:
@@ -135,6 +137,7 @@ class ExpandedVariant:
     ppq: int
     tempo_bpm: int
     time_signature: tuple[int, int]
+    tempo_changes: tuple[tuple[int, int], ...] = ()
 
     @property
     def beats_per_bar(self) -> float:
@@ -159,6 +162,24 @@ def load_song(patterns_path: Path) -> SongData:
     tempo_bpm = _int(raw.get("tempo_bpm"), "tempo_bpm")
     if not 20 <= tempo_bpm <= 400:
         raise TranscriptionError(f"tempo_bpm out of range: {tempo_bpm}")
+
+    tempo_changes_raw = raw.get("tempo_changes", [])
+    if not isinstance(tempo_changes_raw, list):
+        raise TranscriptionError("tempo_changes must be a list")
+    tempo_changes: list[tuple[int, int]] = []
+    for index, item in enumerate(tempo_changes_raw):
+        what = f"tempo_changes item {index + 1}"
+        if not isinstance(item, dict):
+            raise TranscriptionError(f"{what}: expected a mapping with bar and bpm")
+        bar = _int(item.get("bar"), f"{what} bar")
+        bpm = _int(item.get("bpm"), f"{what} bpm")
+        if bar < 2:
+            raise TranscriptionError(f"{what}: bar must be 2 or later")
+        if not 20 <= bpm <= 400:
+            raise TranscriptionError(f"{what}: bpm out of range: {bpm}")
+        if tempo_changes and bar <= tempo_changes[-1][0]:
+            raise TranscriptionError(f"{what}: bars must be strictly increasing")
+        tempo_changes.append((bar, bpm))
 
     ts = raw.get("time_signature")
     if not isinstance(ts, list) or len(ts) != 2:
@@ -262,6 +283,7 @@ def load_song(patterns_path: Path) -> SongData:
         tuning=tuning,
         patterns=patterns,
         capo=capo,
+        tempo_changes=tuple(tempo_changes),
     )
 
 
@@ -361,6 +383,11 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
     total_ticks = total_bars * bar_ticks
     if total_bars <= 0:
         raise TranscriptionError(f"variant {key}: expansion produced no bars")
+    for bar, _bpm in song.tempo_changes:
+        if bar > total_bars:
+            raise TranscriptionError(
+                f"variant {key}: tempo change at bar {bar} is past the end ({total_bars})"
+            )
 
     for note in notes:
         if note.tick < 0 or note.tick + note.duration_ticks > total_ticks + 1:
@@ -383,6 +410,7 @@ def expand_variant(arrangement: Arrangement, key: str) -> ExpandedVariant:
         ppq=ppq,
         tempo_bpm=song.tempo_bpm,
         time_signature=song.time_signature,
+        tempo_changes=song.tempo_changes,
     )
 
 
@@ -404,6 +432,8 @@ def write_midi(expanded: ExpandedVariant, song: SongData, output_path: Path) -> 
     # Priority order at the same tick: meta/text/marker, program, note-off, note-on.
     add(0, 0, MetaMessage("track_name", name=f"{song.song} - {song.artist} (guitar)"))
     add(0, 0, MetaMessage("set_tempo", tempo=bpm2tempo(song.tempo_bpm)))
+    for bar, bpm in expanded.tempo_changes:
+        add((bar - 1) * expanded.ticks_per_bar, 0, MetaMessage("set_tempo", tempo=bpm2tempo(bpm)))
     add(
         0,
         0,
@@ -481,4 +511,18 @@ def build_all(
 
 
 def duration_seconds(expanded: ExpandedVariant) -> float:
-    return expanded.total_bars * expanded.beats_per_bar * 60.0 / expanded.tempo_bpm
+    if not expanded.tempo_changes:
+        return expanded.total_bars * expanded.beats_per_bar * 60.0 / expanded.tempo_bpm
+
+    total = 0.0
+    change_index = 0
+    tempo = expanded.tempo_bpm
+    for bar in range(1, expanded.total_bars + 1):
+        while (
+            change_index < len(expanded.tempo_changes)
+            and expanded.tempo_changes[change_index][0] <= bar
+        ):
+            tempo = expanded.tempo_changes[change_index][1]
+            change_index += 1
+        total += expanded.beats_per_bar * 60.0 / tempo
+    return total
