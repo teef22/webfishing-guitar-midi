@@ -66,7 +66,7 @@ New to modding? See the [Windows/Linux installation guide](docs/installation.md)
 - [Webfishing Guitar Sequencer](https://sequencer.webfishing-guitar.com/) — browser tab/MIDI editor built around the game's guitar.
 - [TuxGuitar](https://github.com/helge17/tuxguitar) — free open-source tab/Guitar Pro editor; export MIDI. Arch Linux: [AUR package](https://aur.archlinux.org/packages/tuxguitar).
 - Official tabs and sheet music — linked per song in each `README.md`.
-- Reference tabs and general MIDI archives — used only when an official source is unavailable; credited per song.
+- More places to find `.mid` files: [MIDI sources](docs/midi-sources.md) — reference tabs and general archives; credited per song.
 
 ## Building and verifying
 
