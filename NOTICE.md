@@ -15,6 +15,9 @@ non-commercial use.
 - **Die House** is composed by Kristofer Maddigan for *Cuphead* (Studio MDHR).
   The Songsterr tab is by `Aussie JarJar`; the MuseScore references belong to
   their authors. No official score is redistributed.
+- **Inkwell Isle Two** is composed by Kristofer Maddigan for *Cuphead* (Studio
+  MDHR). The Songsterr tab is by `Glitchz` and is AI-assisted; the MuseScore
+  reference belongs to its author. No official score is redistributed.
 - **Floral Fury** is composed by Kristofer Maddigan for *Cuphead* (Studio
   MDHR). The Songsterr tab is by `dilesttf`; the MuseScore and Ultimate Guitar
   references belong to their authors. No official score is redistributed.

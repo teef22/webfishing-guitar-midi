@@ -15,6 +15,7 @@ songs/
     ├── die-house/
     ├── dont-deal-with-the-devil/
     ├── floral-fury/
+    ├── inkwell-isle-two/
     ├── murine-corps/
     └── winner-takes-all/
 ```
@@ -34,6 +35,7 @@ Each song folder contains:
 | [Rocket Man](songs/elton-john/rocket-man/) | Elton John | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
+| [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Floral Fury](songs/kristofer-maddigan/floral-fury/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Murine Corps](songs/kristofer-maddigan/murine-corps/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | full | Available |

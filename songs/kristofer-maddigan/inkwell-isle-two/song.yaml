@@ -1,0 +1,26 @@
+title: Inkwell Isle Two
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "3:48"
+arrangement_duration: "3:48"
+tempo_bpm: 160
+time_signature: "4/4 (6/8 pickup)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-79"
+arrangement: "solo acoustic guitar"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-inkwell-isle-two-music-tab-s917933"
+  musescore_reference: "https://musescore.com/longyuxi/cuphead-inkwell-isle-two-guitar"
+  source_video: "https://www.youtube.com/watch?v=aup_iSqqAXE"
+
+variants:
+  full: "Complete 152-bar acoustic-guitar arrangement, 10 structural parts"
+
+notes:
+  - "Complete acoustic-guitar track; bass and drums omitted."
+  - "The first 6/8 pickup bar is represented as a 4/4 bar with a one-beat rest."
+  - "Range 40–79; max five simultaneous notes; no capo."
+  - "Songsterr metadata indicates AI-assisted creation; verify against the original."
