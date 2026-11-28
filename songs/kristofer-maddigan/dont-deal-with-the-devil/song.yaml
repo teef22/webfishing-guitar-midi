@@ -1,0 +1,28 @@
+title: "Don't Deal with the Devil (Main Theme)"
+artist: Kristofer Maddigan
+game: Cuphead
+year: 2017
+duration: "3:30"
+arrangement_duration: "3:12"
+tempo_bpm: 145
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "B-flat major / G minor"
+game_range: "MIDI 40-79"
+arrangement: "lead guitar theme"
+
+sources:
+  primary_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-cuphead-ost-introduction-music-tab-s917784"
+  alternate_tab: "https://www.songsterr.com/a/wsa/cuphead-dont-deal-with-the-devil-introduction-tab-s7460877t5"
+  musescore_reference: "https://musescore.com/user/101036/scores/35449337"
+  musescore_reference_2: "https://musescore.com/user/28667096/scores/6238785"
+
+variants:
+  full: "Complete 116-bar lead-guitar theme, 8 structural parts"
+
+notes:
+  - "Lead guitar track only; rhythm guitar, bass, vocals and drums omitted."
+  - "The four-bar drum intro and seven-bar outro are omitted; lead guitar spans source bars 5–120."
+  - "Thirty high notes are folded down an octave; range 40–79; max five simultaneous notes."
+  - "The public Songsterr tab is AI-generated; verify against the original track."

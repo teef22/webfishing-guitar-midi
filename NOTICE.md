@@ -19,6 +19,10 @@ non-commercial use.
   MDHR). The Songsterr guitar tab is by `Glitchz` and is AI-generated; the
   MuseScore references belong to their authors. No official score is
   redistributed.
+- **Don’t Deal with the Devil** is composed by Kristofer Maddigan for *Cuphead*
+  (Studio MDHR). The Songsterr Introduction tab is by `Glitchz` and is
+  AI-generated; the MuseScore references belong to their authors. No official
+  score is redistributed.
 - The Full Circle official tab PDF is downloaded from the band's website and is
   not redistributed here. It remains the property of its authors.
 - Reference tabs from Ultimate Guitar, Songsterr and MuseScore remain the
