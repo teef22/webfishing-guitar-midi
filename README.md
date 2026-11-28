@@ -9,6 +9,13 @@ This repo turns official tabs, sheet music and credited solo arrangements into `
 ```text
 songs/
 ├── akira-yamaoka/theme-of-laura/
+├── christopher-larkin/bone-bottom/
+├── christopher-larkin/choral-chambers/
+├── christopher-larkin/city-of-tears/
+├── christopher-larkin/dirtmouth/
+├── christopher-larkin/hollow-knight-main-theme/
+├── christopher-larkin/last-dive/
+├── christopher-larkin/nyleth/
 ├── darren-korb/good-riddance/
 ├── elton-john/rocket-man/
 ├── free-throw/two-beers-in/
@@ -49,6 +56,13 @@ Each song folder contains:
 | [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | full | Available |
 | [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | full | Available |
 | [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | full | Available |
+| [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | full | Available |
+| [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | full | Available |
+| [City of Tears](songs/christopher-larkin/city-of-tears/) | Christopher Larkin (Hollow Knight) | full | Available |
+| [Choral Chambers](songs/christopher-larkin/choral-chambers/) | Christopher Larkin (Silksong) | full | Available |
+| [Bone Bottom](songs/christopher-larkin/bone-bottom/) | Christopher Larkin (Silksong) | full | Available |
+| [Nyleth](songs/christopher-larkin/nyleth/) | Christopher Larkin (Silksong) | full | Available |
+| [Last Dive](songs/christopher-larkin/last-dive/) | Christopher Larkin (Silksong) | full | Available |
 | [Carnival Kerfuffle](songs/kristofer-maddigan/carnival-kerfuffle/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Die House](songs/kristofer-maddigan/die-house/) | Kristofer Maddigan (Cuphead) | full | Available |
 | [Inkwell Isle Two](songs/kristofer-maddigan/inkwell-isle-two/) | Kristofer Maddigan (Cuphead) | full | Available |

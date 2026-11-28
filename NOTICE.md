@@ -35,6 +35,31 @@ non-commercial use.
   Team Silent). The Songsterr multi-track tab is by `Arman Duiseyev`; the solo
   cover reference is by William Saffier Geesdorf. No official score is
   redistributed.
+- **Hollow Knight - Main Theme** is composed by Christopher Larkin for *Hollow
+  Knight* (Team Cherry). The Songsterr fingerstyle arrangement is by
+  `Lukasz Kapuscinski`; the simpler 3/4 and popular 4/4 alternates were not
+  used. No official score is redistributed.
+- **Dirtmouth** is composed by Christopher Larkin for *Hollow Knight* (Team
+  Cherry). The Songsterr solo arrangement is by `ElRusete`; the simpler and
+  alternate solo versions were not used. No official score is redistributed.
+- **City of Tears** is composed by Christopher Larkin for *Hollow Knight*
+  (Team Cherry). The Songsterr solo arrangement is AI-generated; the melody-only
+  and 12/8 alternates were not used. No official score is redistributed.
+- **Choral Chambers** is composed by Christopher Larkin for *Hollow Knight:
+  Silksong* (Team Cherry). The Songsterr solo arrangement is by `nemyr42`; the
+  shorter and 4/4 alternates were not used. No official score is redistributed.
+- **Bone Bottom** is composed by Christopher Larkin for *Hollow Knight:
+  Silksong* (Team Cherry). The Songsterr solo arrangement is credited to Harley
+  Guio; the shorter sample version was not used. No official score is
+  redistributed.
+- **Nyleth** is composed by Christopher Larkin for *Hollow Knight: Silksong*
+  (Team Cherry). The Songsterr solo arrangement is by `Amogus`; the Shy Guy
+  Guitar cover and MuseScore piano score were used only as references. No
+  official score is redistributed.
+- **Last Dive** is composed by Christopher Larkin for *Hollow Knight: Silksong*
+  (Team Cherry). The Songsterr solo arrangement is by `nemyr42`; the 5hubee
+  copy was checked but not used, and the Sheet Music Boss edition was used only
+  as a key and meter reference. No official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -70,8 +95,8 @@ non-commercial use.
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
   John Denver’s estate, Free Throw, CD Projekt Red, Konami, Valve, Naughty Dog,
-  Sony Interactive Entertainment, Studio MDHR, Supergiant Games, Webfishing,
-  GDWeave, GDPatch, or any listed mod/tool.
+  Sony Interactive Entertainment, Team Cherry, Studio MDHR, Supergiant Games,
+  Webfishing, GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights
