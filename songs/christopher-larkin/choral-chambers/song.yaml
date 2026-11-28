@@ -1,0 +1,28 @@
+title: Choral Chambers
+artist: Christopher Larkin
+game: "Hollow Knight: Silksong"
+year: 2025
+duration: "2:43"
+arrangement_duration: "2:11"
+tempo_bpm: 115
+time_signature: "3/4"
+tuning: "EADGBE (standard)"
+capo: 3
+game_range: "MIDI 43-79 sounding (written 40-77 + capo 3)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/hollow-knight-silksong-christopher-larkin-choral-chambers-tab-s5732328"
+  shorter_alternate: "https://www.songsterr.com/a/wsa/gitaa-sensei-silksong-choral-chambers-tab-s2466001"
+  fingerstyle_alternate: "https://www.songsterr.com/a/wsa/hollow-knight-silksong-choral-chambers-fingerstyle-tab-s7517975"
+  official_audio: "https://christopherlarkin.bandcamp.com/album/hollow-knight-silksong-original-soundtrack"
+
+variants:
+  full: "Complete 84-bar solo fingerstyle arrangement, 6 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original choir and orchestra are omitted."
+  - "Source uses capo 3; the MIDI stores the sounding pitches."
+  - "Five notes at pitch 80 are folded down an octave to stay inside the game range."
+  - "Range 43–79; max five simultaneous notes; all 522 source notes used."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

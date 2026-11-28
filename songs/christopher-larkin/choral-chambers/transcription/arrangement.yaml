@@ -1,0 +1,20 @@
+# Choral Chambers — Christopher Larkin (Hollow Knight: Silksong)
+# Solo fingerstyle guitar arrangement, 84 bars.
+#
+# The source has no markers. Section labels are structural 16-bar blocks,
+# with a 4-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 84-bar arrangement (2:11 at 115 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Outro, patterns: [outro]}

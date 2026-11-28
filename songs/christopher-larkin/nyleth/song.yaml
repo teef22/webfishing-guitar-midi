@@ -1,0 +1,28 @@
+title: Nyleth
+artist: Christopher Larkin
+game: "Hollow Knight: Silksong"
+year: 2025
+duration: "2:43"
+arrangement_duration: "2:35"
+tempo_bpm: 85
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-74"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/christopher-larkin-nyleth-ost-silksong-tab-s4767446"
+  guitar_reference: "https://www.youtube.com/watch?v=JZOrtyw9GEs"
+  piano_reference: "https://musescore.com/user/32782648/scores/27451636"
+  official_audio: "https://christopherlarkin.bandcamp.com/album/hollow-knight-silksong-original-soundtrack"
+
+variants:
+  full: "Complete 55-bar solo fingerstyle arrangement, 7 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano, strings and choir are omitted."
+  - "The source tab's 120 BPM metadata is corrected to 85 BPM based on the official track."
+  - "All 367 source notes are used; no notes were dropped or folded."
+  - "Range 40–74; max six simultaneous notes; max fret 10."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

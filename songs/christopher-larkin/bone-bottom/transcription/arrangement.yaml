@@ -1,0 +1,20 @@
+# Bone Bottom — Christopher Larkin (Hollow Knight: Silksong)
+# Solo fingerstyle guitar arrangement, 41 bars.
+#
+# The source has no markers. Section labels are structural: 4-bar intro,
+# two 8-bar theme blocks, an 8-bar bridge, an 8-bar theme and a 5-bar ending.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 41-bar arrangement (2:44 at 60 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Theme 3, patterns: [theme-3]}
+      - {name: Ending, patterns: [ending]}
