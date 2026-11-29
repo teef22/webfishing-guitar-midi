@@ -57,6 +57,9 @@ Each song folder contains:
 | [Weight of the World](songs/keiichi-okabe/weight-of-the-world/) | Keiichi Okabe (NieR: Automata) | Available |
 | [Tears in Heaven](songs/eric-clapton/tears-in-heaven/) | Eric Clapton | Available |
 | [Shape of My Heart](songs/sting/shape-of-my-heart/) | Sting | Available |
+| [Fields of Gold](songs/sting/fields-of-gold/) | Sting | Available |
+| [Russians](songs/sting/russians/) | Sting | Available |
+| [House of Cards](songs/radiohead/house-of-cards/) | Radiohead | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

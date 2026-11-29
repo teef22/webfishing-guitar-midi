@@ -1,0 +1,29 @@
+title: Fields of Gold
+artist: Sting
+album: "Ten Summoner's Tales"
+year: 1993
+duration: "3:42"
+arrangement_duration: "3:32"
+tempo_bpm: 104
+time_signature: "4/4"
+key: "B minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-74"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://midifind.com/files/s/sting/sting_fields_of_gold_3/1744-1-0-57188"
+  official_audio: "https://www.youtube.com/watch?v=KLVq0IAzh1A"
+
+variants:
+  full: "Complete 92-bar solo fingerstyle arrangement, 11 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar, derived from an anonymous community MIDI solo-guitar arrangement."
+  - "The MIDI has no string/fret data; the fingering was reconstructed for standard tuning, max fret 11."
+  - "The source marks 110 BPM; the official recording and the MIDI onsets align at 104 BPM, which is used here."
+  - "All 962 source notes are preserved; no notes were dropped, folded or transposed."
+  - "Range 43–74; max five simultaneous notes; max fret 11."
+  - "The source has no section markers; labels are structural 8-bar blocks."
+  - "The source is an anonymous community MIDI, not an official score."

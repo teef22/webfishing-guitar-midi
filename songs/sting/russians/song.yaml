@@ -1,0 +1,30 @@
+title: Russians
+artist: Sting
+album: "The Dream of the Blue Turtles"
+year: 1985
+duration: "3:58"
+arrangement_duration: "4:00"
+tempo_bpm: 98
+time_signature: "4/4"
+key: "C minor (written A minor, capo 3)"
+tuning: "EADGBE (standard)"
+capo: 3
+game_range: "MIDI 43-79 sounding (written 40-76 + capo 3)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://bitmidi.com/russians-mid"
+  official_audio: "https://www.youtube.com/watch?v=wHylQRVN2Qs"
+
+variants:
+  full: "Complete 98-bar solo fingerstyle arrangement, 12 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the karaoke MIDI's melody, harmony, bass and fills are combined."
+  - "The source has no guitar track; track 3 duplicates the melody and was not used."
+  - "All 840 used note attacks are preserved; 93 sustains are clipped at bar ends or string conflicts."
+  - "The 14 low F2 bass notes are raised an octave; melody notes above MIDI 79 are lowered an octave."
+  - "The source is notated at 98 BPM; its 98-bar form runs 4:00, close to the 3:58 single."
+  - "Written with A-minor shapes and capo 3; the MIDI sounds in the original C minor."
+  - "Range 43–79; max four simultaneous notes after clipping; max written fret 14."
+  - "The source is a community karaoke MIDI, not an official score."

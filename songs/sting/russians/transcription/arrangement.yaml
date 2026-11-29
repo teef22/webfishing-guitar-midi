@@ -1,0 +1,26 @@
+# Russians — Sting
+# Solo fingerstyle guitar arrangement, 98 bars in 4/4.
+#
+# The source has no section markers. Labels are structural: a 2-bar
+# intro, ten 8-bar parts, and a 16-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 98-bar arrangement (4:00 at 98 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Part 7, patterns: [part-7]}
+      - {name: Part 8, patterns: [part-8]}
+      - {name: Part 9, patterns: [part-9]}
+      - {name: Part 10, patterns: [part-10]}
+      - {name: Outro, patterns: [outro]}

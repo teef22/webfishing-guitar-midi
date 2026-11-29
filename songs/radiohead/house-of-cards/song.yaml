@@ -1,0 +1,31 @@
+title: House of Cards
+artist: Radiohead
+album: "In Rainbows"
+year: 2007
+duration: "5:28"
+arrangement_duration: "5:17"
+tempo_bpm: 112
+time_signature: "4/4"
+key: "F major"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-75"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.rppmf.com/radiohead.htm"
+  official_audio: "https://www.youtube.com/watch?v=8nTFjVm9sTQ"
+
+variants:
+  full: "Complete 148-bar solo fingerstyle arrangement, 10 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; uses the MIDI's Guitar 1, Melody and E-Bow tracks."
+  - "Bass, choir and percussion are omitted; the guitar's low notes cover the bass."
+  - "Very short MIDI notes are lengthened to 0.1 beat; 61 sustains are clipped."
+  - "Two melody notes at bars 56 and 103 are omitted where they conflict with the guitar chord."
+  - "All 2,720 used attacks are preserved; no notes are transposed."
+  - "The source tab uses Drop D + capo 3, but the MIDI stores sounding pitches; this arrangement is standard tuning, no capo."
+  - "Source tempo 111.72 BPM; 112 BPM is used. 148 bars = 5:17; the album is 5:28."
+  - "Range 43–75; max five simultaneous notes; max fret 11."
+  - "The source is a community full-band MIDI, not an official score."

@@ -120,6 +120,18 @@ non-commercial use.
   and performed by Sting. The Songsterr solo arrangement is listed under
   *Fingerstyle Covers*; the MIDI is a fan adaptation. No official score is
   redistributed.
+- **Fields of Gold** is written and performed by Sting, from *Ten Summoner’s
+  Tales* (1993). The source is an anonymous solo-guitar MIDI uploaded to
+  MidiFind.com; the fingering was reconstructed for this arrangement. No
+  official score is redistributed.
+- **Russians** is written and performed by Sting, from *The Dream of the Blue
+  Turtles* (1985). The source is a community karaoke MIDI credited to
+  Alexandre LE KIM; the solo reduction and fingering are this repository’s
+  work. No official score is redistributed.
+- **House of Cards** is written and performed by Radiohead, from *In Rainbows*
+  (2007). The source is a community full-band MIDI credited to
+  Rockettoalgeria; the solo reduction and fingering are this repository’s
+  work. No official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -155,7 +167,7 @@ non-commercial use.
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
   John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas,
-  Simon & Garfunkel, Paul Simon, Rammstein, Square Enix, Toby Fox,
+  Simon & Garfunkel, Paul Simon, Rammstein, Radiohead, Square Enix, Toby Fox,
   Eric Clapton, Sting, Dominic Miller, Shogo Sakai, Nintendo, Steve Lacy,
   Free Throw, CD Projekt Red, Konami, Valve, Naughty Dog, Sony Interactive
   Entertainment, Team Cherry, Studio MDHR, Supergiant Games, Webfishing,

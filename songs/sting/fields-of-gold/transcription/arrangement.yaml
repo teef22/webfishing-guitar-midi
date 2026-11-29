@@ -1,0 +1,25 @@
+# Fields of Gold — Sting
+# Solo fingerstyle guitar arrangement, 92 bars in 4/4.
+#
+# The source MIDI has no section markers. Labels are structural
+# 8-bar blocks, with the first 8 bars as Intro and the last 12 as Outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 92-bar arrangement (3:32 at 104 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Part 7, patterns: [part-7]}
+      - {name: Part 8, patterns: [part-8]}
+      - {name: Part 9, patterns: [part-9]}
+      - {name: Outro, patterns: [outro]}
