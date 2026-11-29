@@ -1,0 +1,30 @@
+title: House of the Rising Sun
+artist: The Animals
+album: "The Animals"
+year: 1964
+duration: "4:28"
+arrangement_duration: "4:25"
+tempo_bpm: 118
+time_signature: "6/8"
+key: "A minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-71"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_transcription: "https://www.songsterr.com/a/wsa/animals-the-house-of-the-rising-sun-tab-s63"
+  official_audio: "https://www.youtube.com/watch?v=PqW4GCmQSt4"
+  tommy_emmanuel_alternate: "https://www.songsterr.com/a/wsa/tommy-emmanuel-house-of-the-rising-sun-tab-s392483"
+  sciortino_alternate: "https://www.songsterr.com/a/wsa/francois-sciortino-the-house-of-the-rising-sun-tab-s91866"
+
+variants:
+  full: "Complete 174-bar solo fingerstyle arrangement, 14 structural markers"
+
+notes:
+  - "Traditional folk song, popularized by The Animals' 1964 recording."
+  - "Solo reduction of the official multi-track transcription: guitar arpeggios plus vocal melody."
+  - "The source tab marks 120 BPM; 118 BPM is used to match the official recording."
+  - "All 238 vocal melody notes are preserved; 266 conflicting guitar notes were removed."
+  - "Range 40–71; max five simultaneous notes; max fret 9."
+  - "The source transcription is a regular community tab, not AI-generated."

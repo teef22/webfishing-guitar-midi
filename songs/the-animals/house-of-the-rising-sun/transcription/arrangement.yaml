@@ -1,0 +1,29 @@
+# House of the Rising Sun — The Animals
+# Solo fingerstyle guitar arrangement, 174 bars in 6/8 at 118 BPM.
+#
+# The source markers define the full form: intro, six verses,
+# interludes, an instrumental solo and an outro. The solo reduction
+# combines the original guitar arpeggios with the vocal melody.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 174-bar arrangement (4:25 at 118 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse A, patterns: [a-verse]}
+      - {name: Interlude A, patterns: [a-interlude]}
+      - {name: Verse B, patterns: [b-verse]}
+      - {name: Interlude B, patterns: [b-interlude]}
+      - {name: Verse C, patterns: [c-verse]}
+      - {name: Interlude C, patterns: [c-interlude]}
+      - {name: Solo, patterns: [solo]}
+      - {name: Verse D, patterns: [d-verse]}
+      - {name: Interlude D, patterns: [d-interlude]}
+      - {name: Verse E, patterns: [e-verse]}
+      - {name: Interlude E, patterns: [e-interlude]}
+      - {name: Verse F, patterns: [f-verse]}
+      - {name: Outro, patterns: [outro]}

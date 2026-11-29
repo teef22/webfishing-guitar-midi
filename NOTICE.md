@@ -64,6 +64,15 @@ non-commercial use.
   The Beatles. The Songsterr fingerstyle arrangement is by `MARTiAN88`; the
   shorter Yuri Volkov arrangement and the classical alternates were not used.
   No official score is redistributed.
+- **The House of the Rising Sun** is a traditional folk song. This arrangement
+  follows The Animals' 1964 recording, whose arrangement is credited to Alan
+  Price. The Songsterr multi-track transcription is by `Leland Leung` and
+  contributors; the Tommy Emmanuel, François Sciortino and anonymous solo tabs
+  were checked but not used. No official score is redistributed.
+- **Dust in the Wind** is written by Kerry Livgren and performed by Kansas. The
+  Songsterr fingerstyle arrangement is by `Jim VP`, listed as a Kelly Valleau
+  cover; the fuller Sungha Jung arrangement was checked but not used. No
+  official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -98,10 +107,10 @@ non-commercial use.
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
-  John Denver’s estate, The Beatles, Apple Corps, Free Throw, CD Projekt Red,
-  Konami, Valve, Naughty Dog, Sony Interactive Entertainment, Team Cherry,
-  Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed
-  mod/tool.
+  John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas, Free
+  Throw, CD Projekt Red, Konami, Valve, Naughty Dog, Sony Interactive
+  Entertainment, Team Cherry, Studio MDHR, Supergiant Games, Webfishing,
+  GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

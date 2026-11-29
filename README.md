@@ -42,6 +42,8 @@ Each song folder contains:
 | [Don't Deal with the Devil](songs/kristofer-maddigan/dont-deal-with-the-devil/) | Kristofer Maddigan (Cuphead) | Available |
 | [Winner Takes All](songs/kristofer-maddigan/winner-takes-all/) | Kristofer Maddigan (Cuphead) | Available |
 | [Yesterday](songs/the-beatles/yesterday/) | The Beatles | Available |
+| [House of the Rising Sun](songs/the-animals/house-of-the-rising-sun/) | The Animals | Available |
+| [Dust in the Wind](songs/kansas/dust-in-the-wind/) | Kansas | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

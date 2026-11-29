@@ -1,0 +1,24 @@
+# Dust in the Wind — Kansas
+# Solo fingerstyle guitar arrangement, 73 bars in 4/4.
+#
+# The source has markers for intro, verses, choruses, solo and outro. The
+# source's 2/4 outro bar is re-barred into 4/4; its 6-beat phrase is repeated
+# four times and followed by the final chord.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 73-bar arrangement (3:06 at 94 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Solo, patterns: [solo]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Chorus 3, patterns: [chorus-3]}
+      - {name: Outro, patterns: [outro, final]}

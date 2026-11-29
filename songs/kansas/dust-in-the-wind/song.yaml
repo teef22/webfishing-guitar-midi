@@ -1,0 +1,29 @@
+title: Dust in the Wind
+artist: Kansas
+album: "Point of Know Return"
+year: 1977
+duration: "3:26"
+arrangement_duration: "3:06"
+tempo_bpm: 94
+time_signature: "4/4"
+key: "A minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-70"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/kansas-dust-in-the-wind-fingerstyle-tab-s406855"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/sungha-jung-dust-in-the-wind-tab-s78605"
+  official_audio: "https://www.youtube.com/watch?v=zVokojoF_lY"
+
+variants:
+  full: "Complete 73-bar solo fingerstyle arrangement, 9 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original vocals, violin and rhythm section are omitted."
+  - "The source tab marks 92 BPM; the official recording is 94 BPM, used here."
+  - "The source's 2/4 outro bar is re-barred into 4/4; the 6-beat outro phrase is repeated four times."
+  - "All source notes are preserved; repeating the outro adds three more passes, for 1,158 notes total."
+  - "Range 42–70; max four simultaneous notes; max fret 7."
+  - "The primary arrangement is a regular user transcription, not AI-generated."
