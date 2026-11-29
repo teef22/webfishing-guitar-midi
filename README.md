@@ -46,6 +46,7 @@ Each song folder contains:
 | [Dust in the Wind](songs/kansas/dust-in-the-wind/) | Kansas | Available |
 | [The Sound of Silence](songs/simon-and-garfunkel/the-sound-of-silence/) | Simon & Garfunkel | Available |
 | [Du Hast](songs/rammstein/du-hast/) | Rammstein | Available |
+| [Song of the Ancients](songs/keiichi-okabe/song-of-the-ancients/) | Keiichi Okabe (NieR: Replicant) | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

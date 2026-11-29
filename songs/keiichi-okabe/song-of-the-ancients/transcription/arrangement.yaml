@@ -1,0 +1,22 @@
+# Song of the Ancients — Keiichi Okabe (NieR: Replicant)
+# Solo fingerstyle guitar arrangement, 86 bars in 3/4.
+#
+# The source has no markers. Section labels are structural: a 4-bar intro,
+# five 16-bar parts and a 2-bar outro, matching the repeating phrases in the
+# solo-guitar cover.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 86-bar arrangement (2:48 at 92 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Outro, patterns: [outro]}

@@ -1,0 +1,29 @@
+title: Song of the Ancients
+artist: Keiichi Okabe
+game: "NieR: Replicant"
+year: 2010
+duration: "3:05"
+arrangement_duration: "2:48"
+tempo_bpm: 92
+time_signature: "3/4"
+key: "C minor (source arrangement)"
+tuning: "EADGBE (standard)"
+capo: 3
+game_range: "MIDI 43-70 sounding (written 40-67 + capo 3)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/nier-replicant-john-oeth-song-of-the-ancients-tab-s3083159"
+  source_performance: "https://www.youtube.com/watch?v=w3IhSNeFerI"
+  accompaniment_reference: "https://www.songsterr.com/a/wsa/keiichi-okabe-nier-replicant-song-of-the-ancients-devola-accompaniment-tab-s509895"
+  official_audio: "https://www.youtube.com/watch?v=K_gC9-wo51E"
+
+variants:
+  full: "Complete 86-bar solo fingerstyle arrangement, 7 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original vocals, strings and accompaniment are omitted."
+  - "The source tab is AI-generated; it was checked against John Oeth's performance."
+  - "The tab's 96 BPM is corrected to 92 BPM to match Oeth's performance."
+  - "Source capo 3; the MIDI stores sounding pitches in C minor."
+  - "All 658 source notes are preserved; range 43–70; max four simultaneous notes; max fret 5."
