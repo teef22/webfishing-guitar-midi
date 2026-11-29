@@ -56,6 +56,7 @@ Each song folder contains:
 | [nothing](songs/steve-lacy/nothing/) | Steve Lacy | Available |
 | [Weight of the World](songs/keiichi-okabe/weight-of-the-world/) | Keiichi Okabe (NieR: Automata) | Available |
 | [Tears in Heaven](songs/eric-clapton/tears-in-heaven/) | Eric Clapton | Available |
+| [Shape of My Heart](songs/sting/shape-of-my-heart/) | Sting | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

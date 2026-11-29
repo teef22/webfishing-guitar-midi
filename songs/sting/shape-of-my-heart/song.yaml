@@ -1,0 +1,29 @@
+title: Shape of My Heart
+artist: Sting
+album: "Ten Summoner's Tales"
+year: 1993
+duration: "4:38"
+arrangement_duration: "4:31"
+tempo_bpm: 85
+time_signature: "4/4"
+key: "F# minor"
+tuning: "EADGBE (standard)"
+capo: 2
+game_range: "MIDI 42-74 sounding (written 40-72 + capo 2)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/fingerstyle-covers-sting-shape-of-my-heart-tab-s88531"
+  official_audio: "https://www.youtube.com/watch?v=NlwIDxCjL-8"
+
+variants:
+  full: "Complete 96-bar solo fingerstyle arrangement, 11 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the vocal, bass, drums and production are omitted."
+  - "The source tab uses capo 2 and written E-minor shapes; the MIDI sounds in F# minor."
+  - "The tab marks 80 BPM, which appears to be an editor default; the official recording runs at about 85 BPM, which is used here."
+  - "The source's two 2/4 transition bars are padded to 4/4 by holding their final notes."
+  - "All 1,469 source notes are preserved; 10 same-string overlaps are clipped."
+  - "Range 42–74 sounding; max six simultaneous notes; max written fret 10 (12 with capo)."
+  - "The Songsterr tab is a regular user transcription, not AI-generated."

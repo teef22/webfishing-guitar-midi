@@ -116,6 +116,10 @@ non-commercial use.
   performed by Eric Clapton. The Songsterr fingerstyle arrangement is by
   `Nick Bondarenko` / Redtabber; the shorter classical-guitar alternate was not
   used. No official score is redistributed.
+- **Shape of My Heart** is written by Sting (Gordon Sumner) and Dominic Miller
+  and performed by Sting. The Songsterr solo arrangement is listed under
+  *Fingerstyle Covers*; the MIDI is a fan adaptation. No official score is
+  redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -152,10 +156,10 @@ non-commercial use.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
   John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas,
   Simon & Garfunkel, Paul Simon, Rammstein, Square Enix, Toby Fox,
-  Eric Clapton, Shogo Sakai, Nintendo, Steve Lacy, Free Throw, CD Projekt Red,
-  Konami, Valve, Naughty Dog, Sony Interactive Entertainment, Team Cherry,
-  Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed
-  mod/tool.
+  Eric Clapton, Sting, Dominic Miller, Shogo Sakai, Nintendo, Steve Lacy,
+  Free Throw, CD Projekt Red, Konami, Valve, Naughty Dog, Sony Interactive
+  Entertainment, Team Cherry, Studio MDHR, Supergiant Games, Webfishing,
+  GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

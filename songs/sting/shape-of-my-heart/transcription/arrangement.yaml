@@ -1,0 +1,25 @@
+# Shape of My Heart — Sting (written with Dominic Miller)
+# Solo fingerstyle guitar arrangement, 96 bars in 4/4.
+#
+# Section markers follow the source tab. The two 2/4 transition bars
+# (source bars 49 and 88) are padded to 4/4 by holding their final notes.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 96-bar arrangement (4:31 at 85 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Verse 4, patterns: [verse-4]}
+      - {name: Verse 5, patterns: [verse-5]}
+      - {name: Interlude, patterns: [interlude]}
+      - {name: Verse 6, patterns: [verse-6]}
+      - {name: Verse 7, patterns: [verse-7]}
+      - {name: Verse 8, patterns: [verse-8]}
+      - {name: Outro, patterns: [outro]}
