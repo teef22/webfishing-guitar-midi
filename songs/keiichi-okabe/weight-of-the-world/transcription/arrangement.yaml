@@ -1,0 +1,22 @@
+# Weight of the World — Keiichi Okabe (NieR: Automata)
+# Solo fingerstyle guitar arrangement, 64 bars in 4/4.
+#
+# The source is a 32-bar arrangement repeated twice. The repeat is expanded
+# into eight 8-bar parts; labels are structural, not lyric markers.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 64-bar arrangement (3:25 at 75 BPM).
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-1]}
+      - {name: Part 6, patterns: [part-2]}
+      - {name: Part 7, patterns: [part-3]}
+      - {name: Part 8, patterns: [part-4]}

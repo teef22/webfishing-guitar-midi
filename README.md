@@ -50,6 +50,12 @@ Each song folder contains:
 | [Dearly Beloved](songs/yoko-shimomura/dearly-beloved/) | Yoko Shimomura (Kingdom Hearts) | Available |
 | [The Third Sanctuary](songs/toby-fox/the-third-sanctuary/) | Toby Fox (DELTARUNE) | Available |
 | [Fallen Down](songs/toby-fox/fallen-down/) | Toby Fox (Undertale) | Available |
+| [Another Medium](songs/toby-fox/another-medium/) | Toby Fox (Undertale) | Available |
+| [CORE](songs/toby-fox/core/) | Toby Fox (Undertale) | Available |
+| [A Letter to You, Honey](songs/shogo-sakai/a-letter-to-you-honey/) | Shogo Sakai (MOTHER 3) | Available |
+| [nothing](songs/steve-lacy/nothing/) | Steve Lacy | Available |
+| [Weight of the World](songs/keiichi-okabe/weight-of-the-world/) | Keiichi Okabe (NieR: Automata) | Available |
+| [Tears in Heaven](songs/eric-clapton/tears-in-heaven/) | Eric Clapton | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

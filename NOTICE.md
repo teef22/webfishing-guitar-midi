@@ -97,6 +97,25 @@ non-commercial use.
 - **Fallen Down** is composed by Toby Fox for *Undertale*. The Songsterr solo
   arrangement is by `Oleg Kalbenko`; the longer extended arrangements were
   checked but not used. No official score is redistributed.
+- **Another Medium** and **CORE** are composed by Toby Fox for *Undertale*. The
+  Songsterr multi-track transcriptions are by `lookstothestars` and
+  `yabadabadop`; the solo reductions combine the lead synth, bass and main
+  accompaniment. No official score is redistributed.
+- **A Letter to You, Honey** is composed by Shogo Sakai for *MOTHER 3*
+  (Nintendo). The Songsterr fingerstyle arrangement is by `henry`; it is a new
+  community transcription checked against the original. No official score is
+  redistributed.
+- **nothing** is written and performed by Steve Lacy. The Songsterr
+  transcription is by `67`; the solo reduction combines its acoustic-guitar and
+  vocal tracks. No official score is redistributed.
+- **Weight of the World** is composed by Keiichi Okabe for *NieR: Automata*
+  (Square Enix). The Songsterr solo arrangement is by `Jeffrey Yu`; the
+  AI-generated classical-guitar alternate was not used. No official score is
+  redistributed.
+- **Tears in Heaven** is written by Eric Clapton and Will Jennings and
+  performed by Eric Clapton. The Songsterr fingerstyle arrangement is by
+  `Nick Bondarenko` / Redtabber; the shorter classical-guitar alternate was not
+  used. No official score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -132,10 +151,11 @@ non-commercial use.
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
   John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas,
-  Simon & Garfunkel, Paul Simon, Rammstein, Square Enix, Toby Fox, Free Throw,
-  CD Projekt Red, Konami, Valve, Naughty Dog, Sony Interactive Entertainment,
-  Team Cherry, Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or
-  any listed mod/tool.
+  Simon & Garfunkel, Paul Simon, Rammstein, Square Enix, Toby Fox,
+  Eric Clapton, Shogo Sakai, Nintendo, Steve Lacy, Free Throw, CD Projekt Red,
+  Konami, Valve, Naughty Dog, Sony Interactive Entertainment, Team Cherry,
+  Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed
+  mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

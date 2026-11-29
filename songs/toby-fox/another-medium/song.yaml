@@ -1,0 +1,27 @@
+title: Another Medium
+artist: Toby Fox
+game: Undertale
+year: 2015
+duration: "2:27"
+arrangement_duration: "2:18"
+tempo_bpm: 134
+time_signature: "4/4"
+key: "F minor (source reduction)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 51-79"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_transcription: "https://www.songsterr.com/a/wsa/toby-fox-another-medium-tab-s405431"
+  official_audio: "https://www.youtube.com/watch?v=NP4sPRIyHKM"
+
+variants:
+  full: "Complete 77-bar guitar reduction, 5 structural parts"
+
+notes:
+  - "Guitar reduction of the synth lead, bass and arpeggio tracks; drums, piano and synth voice are omitted."
+  - "Bass is transposed up two octaves; arpeggio notes above MIDI 79 are folded down."
+  - "44 arpeggio notes were omitted where they collided with the melody/bass; 1,104 notes remain."
+  - "Range 51–79; max five simultaneous notes; max fret 15."
+  - "The multi-track source is a regular community transcription, not AI-generated."

@@ -1,0 +1,26 @@
+title: CORE
+artist: Toby Fox
+game: Undertale
+year: 2015
+duration: "2:51"
+arrangement_duration: "2:45"
+tempo_bpm: 141
+time_signature: "4/4"
+key: "E major (source reduction)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-73"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_transcription: "https://www.songsterr.com/a/wsa/toby-fox-core-tab-s406342"
+  official_audio: "https://www.youtube.com/watch?v=SEOYyM9n9mw"
+
+variants:
+  full: "Complete 97-bar guitar reduction, 6 structural parts"
+
+notes:
+  - "Guitar reduction of the lead synth, bass and strings; overdriven guitar, piano, vibraphone and drums are omitted."
+  - "Bass is transposed up one octave; 5 string notes were omitted where they collided."
+  - "995 notes remain; range 42–73; max four simultaneous notes; max fret 15."
+  - "The multi-track source is a regular community transcription, not AI-generated."

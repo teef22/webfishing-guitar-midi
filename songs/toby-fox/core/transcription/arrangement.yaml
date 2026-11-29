@@ -1,0 +1,18 @@
+# CORE — Toby Fox (Undertale)
+# Solo fingerstyle guitar reduction, 97 bars in 4/4.
+# Source has no markers; parts are structural blocks.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle reduction
+    description: Complete 97-bar arrangement.
+    sections:
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}

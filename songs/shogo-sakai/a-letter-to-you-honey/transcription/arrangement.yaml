@@ -1,0 +1,15 @@
+# A Letter to You, Honey — Shogo Sakai (MOTHER 3)
+# Solo fingerstyle guitar arrangement, 21 bars in 4/4.
+#
+# The source has two structural sections. The empty trailing bars are trimmed.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 21-bar arrangement (1:03 at 80 BPM).
+    sections:
+      - {name: Section 1, patterns: [section-1]}
+      - {name: Section 2, patterns: [section-2]}

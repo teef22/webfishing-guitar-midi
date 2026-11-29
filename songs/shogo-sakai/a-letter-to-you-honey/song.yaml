@@ -1,0 +1,27 @@
+title: A Letter to You, Honey
+artist: Shogo Sakai
+game: MOTHER 3
+year: 2006
+duration: "1:05"
+arrangement_duration: "1:03"
+tempo_bpm: 80
+time_signature: "4/4"
+key: "D major (source arrangement)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 45-74"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/mother-3-letter-to-you-honey-fingerstyle-tab-s8195274"
+  reference_audio: "https://www.youtube.com/watch?v=zV6pCx_eQjM"
+
+variants:
+  full: "Complete 21-bar solo fingerstyle arrangement, 2 structural sections"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano and instrumentation are omitted."
+  - "The tab marks 64 BPM; 80 BPM is used to match the 1:05 original."
+  - "The source's 12 empty trailing bars are trimmed; 273 notes remain."
+  - "Range 45–74; max five simultaneous notes; max fret 12."
+  - "The source is a new community transcription, not AI-generated; it was checked against the original."

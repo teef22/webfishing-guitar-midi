@@ -1,0 +1,26 @@
+title: nothing
+artist: Steve Lacy
+album: "Oh Yeah?"
+year: 2026
+duration: "2:30"
+arrangement_duration: "2:22"
+tempo_bpm: 94
+time_signature: "3/4"
+key: "A major"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-69"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/steve-lacy-nothing-tab-s6083611"
+  official_audio: "https://www.youtube.com/watch?v=PbD5tyvPycw"
+
+variants:
+  full: "Complete 74-bar solo fingerstyle arrangement, 10 structural parts"
+
+notes:
+  - "Solo fingerstyle guitar; the acoustic-guitar part and vocal melody are combined."
+  - "70 guitar notes overlapping the melody on the same string are removed; all 166 vocal notes are preserved."
+  - "673 notes; range 43–69; max three simultaneous notes; max fret 8."
+  - "The source is a regular user transcription, not AI-generated."

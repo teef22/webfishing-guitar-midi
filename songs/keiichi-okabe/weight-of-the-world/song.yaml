@@ -1,0 +1,28 @@
+title: Weight of the World
+artist: Keiichi Okabe
+game: "NieR: Automata"
+year: 2017
+duration: "5:45"
+arrangement_duration: "3:25"
+tempo_bpm: 75
+time_signature: "4/4"
+key: "C major (source arrangement)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-69"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/keiichi-okabe-weight-of-the-world-tab-s568491"
+  classical_alternate: "https://www.songsterr.com/a/wsa/nier-automata-weight-of-the-world-classical-guitar-solo-w-tab-s3051452"
+  official_audio: "https://www.youtube.com/watch?v=Yza2l5sWYzg"
+
+variants:
+  full: "Complete 64-bar solo fingerstyle arrangement, 8 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; vocals, strings, piano and drums are omitted."
+  - "The source repeats the 32-bar arrangement twice; the MIDI expands it to 64 bars."
+  - "Tempo 75 BPM; the official English version is 5:45, while this is a condensed 3:25 solo arrangement."
+  - "All 884 expanded notes are used; range 40–69; max six simultaneous notes; max fret 6."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

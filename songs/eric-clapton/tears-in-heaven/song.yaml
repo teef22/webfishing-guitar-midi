@@ -1,0 +1,28 @@
+title: Tears in Heaven
+artist: Eric Clapton
+album: "Unplugged"
+year: 1992
+duration: "4:36"
+arrangement_duration: "4:33"
+tempo_bpm: 80
+time_signature: "4/4"
+key: "A major"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-71"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/redtabber-eric-clapton-tears-in-heaven-fingerstyle-tab-s446758"
+  classical_alternate: "https://www.songsterr.com/a/wsa/eric-clapton-tears-in-heaven-classical-guitar-tab-s736687"
+  official_audio: "https://www.youtube.com/watch?v=JxPj3GAYYZ0"
+
+variants:
+  full: "Complete 91-bar solo fingerstyle arrangement, 12 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; vocals, bass, drums and the second guitar are omitted."
+  - "The source has 92 bars; the empty final bar is trimmed, leaving 91 bars."
+  - "One note crossing bar 7 is clipped to the bar line."
+  - "All 1,261 source notes are preserved; range 40–71; max four simultaneous notes; max fret 7."
+  - "The primary arrangement is a regular user transcription, not AI-generated."
