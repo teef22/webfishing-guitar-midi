@@ -1,0 +1,29 @@
+title: The Third Sanctuary
+artist: Toby Fox
+game: "DELTARUNE Chapters 3+4"
+year: 2025
+duration: "4:07"
+arrangement_duration: "4:11"
+tempo_bpm: 170
+time_signature: "4/4"
+key: "F# major (source guitar track)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 47-77"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_transcription: "https://www.songsterr.com/a/wsa/toby-fox-the-third-sanctuary-tab-s1656329"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/toby-fox-third-sanctuary-tab-s2458002"
+  official_audio: "https://www.youtube.com/watch?v=62uqsJB1BVU"
+
+variants:
+  full: "Complete 178-bar solo fingerstyle reduction, 10 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar reduction; drums, synth bass, strings, choir and most guitar layers are omitted."
+  - "Source uses mixed 18/8, 11/8, 12/8, 5/4 and 4/8; re-barred into 4/4."
+  - "The guitar tracks are silent in the Bridge, so the choir lead melody is adapted there."
+  - "One fret-16 note is re-fingered on string 1; all 1,111 main guitar notes and 17 bridge melody notes are preserved."
+  - "Range 47–77; max four simultaneous notes; max fret 14."
+  - "The primary transcription is a regular community multi-track tab, not AI-generated."

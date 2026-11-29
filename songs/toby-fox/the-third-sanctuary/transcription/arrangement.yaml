@@ -1,0 +1,25 @@
+# The Third Sanctuary — Toby Fox (DELTARUNE Chapters 3+4)
+# Solo fingerstyle guitar arrangement, 178 bars in 4/4.
+#
+# The source is in mixed meters; this reduction re-bars the main guitar
+# layer into 4/4 and uses the choir lead melody for the Bridge, where all
+# guitar tracks are silent. Source markers are rounded to the nearest bar.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 178-bar arrangement (4:11 at 170 BPM).
+    sections:
+      - {name: Intro 1, patterns: [intro-1]}
+      - {name: Intro 2, patterns: [intro-2]}
+      - {name: Section 1, patterns: [section-1]}
+      - {name: Section 2, patterns: [section-2]}
+      - {name: Section 3, patterns: [section-3]}
+      - {name: Section 4, patterns: [section-4]}
+      - {name: Section 5, patterns: [section-5]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Section 6, patterns: [section-6]}
+      - {name: Outro, patterns: [outro]}

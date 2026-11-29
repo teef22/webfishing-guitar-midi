@@ -1,0 +1,27 @@
+# Fallen Down — Toby Fox (Undertale)
+# Solo fingerstyle guitar arrangement of the 9-bar theme.
+#
+# The source repeats the theme five times. The full variant follows that
+# repeat count; the short variant uses three passes, close to the 0:58
+# original track.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full five-pass arrangement
+    description: The 9-bar theme repeated five times (1:30 at 90 BPM).
+    sections:
+      - {name: Theme 1, patterns: [theme]}
+      - {name: Theme 2, patterns: [theme]}
+      - {name: Theme 3, patterns: [theme]}
+      - {name: Theme 4, patterns: [theme]}
+      - {name: Theme 5, patterns: [theme]}
+  short:
+    title: Three-pass short version
+    description: The 9-bar theme repeated three times (0:54 at 90 BPM), close to the 0:58 original.
+    sections:
+      - {name: Theme 1, patterns: [theme]}
+      - {name: Theme 2, patterns: [theme]}
+      - {name: Theme 3, patterns: [theme]}

@@ -1,0 +1,28 @@
+title: Fallen Down
+artist: Toby Fox
+game: Undertale
+year: 2015
+duration: "0:58"
+arrangement_duration: "1:30"
+tempo_bpm: 90
+time_signature: "6/8"
+key: "F# minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 43-67"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/toby-fox-undertale-fallen-down-finger-style-tab-s509538"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/toby-fox-fallen-down-undertale-tab-s585029"
+  official_audio: "https://www.youtube.com/watch?v=qH5hM1ILuFQ"
+
+variants:
+  full: "Five passes of the 9-bar theme, 45 bars"
+  short: "Three passes of the 9-bar theme, 27 bars"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano and instrumentation are omitted."
+  - "The source repeats the 9-bar theme five times; the full variant follows that, the short variant uses three passes."
+  - "All 91 notes of the theme are preserved; range 43–67; max two simultaneous notes; max fret 4."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

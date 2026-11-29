@@ -1,0 +1,29 @@
+title: Dearly Beloved
+artist: Yoko Shimomura
+game: "Kingdom Hearts"
+year: 2002
+duration: "1:13"
+arrangement_duration: "1:58"
+tempo_bpm: 57
+time_signature: "4/4"
+key: "C minor"
+tuning: "Drop D (DADGBE) + capo 6"
+capo: 6
+game_range: "MIDI 44-79 sounding (written 38-73 + capo 6)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/yoko-shimomura-dearly-beloved-sourpls-acoustic-guitar-tab-s404156"
+  alternate_arrangement: "https://www.songsterr.com/a/wsa/william-saffier-geesdorf-dearly-beloved-kingdom-hearts-tab-s489629"
+  official_audio: "https://www.youtube.com/watch?v=sihC5l_gIak"
+
+variants:
+  full: "Complete 28-bar solo fingerstyle arrangement, 5 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original piano, strings and harp are omitted."
+  - "Source uses drop D with capo 6; the MIDI stores sounding pitches in C minor."
+  - "The source's 7/4 cadenza bar is normalized to 4/4; the final ringing chord is shortened at the bar line."
+  - "Tempo 57 BPM, following the source's slow tempo."
+  - "All 253 source notes are preserved; range 44–79; max four simultaneous notes; max fret 9."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

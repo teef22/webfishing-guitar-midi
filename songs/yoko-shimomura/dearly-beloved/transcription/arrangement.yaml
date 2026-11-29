@@ -1,0 +1,20 @@
+# Dearly Beloved — Yoko Shimomura (Kingdom Hearts)
+# Solo fingerstyle guitar arrangement, 28 bars in 4/4.
+#
+# The source has no markers. Section labels are structural: a 4-bar intro,
+# three theme blocks and a 4-bar outro. The source's 7/4 cadenza bar is
+# normalized to 4/4.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 28-bar arrangement (1:58 at 57 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Theme 3, patterns: [theme-3]}
+      - {name: Outro, patterns: [outro]}
