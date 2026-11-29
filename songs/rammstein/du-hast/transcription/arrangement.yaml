@@ -1,0 +1,27 @@
+# Du Hast — Rammstein
+# Solo fingerstyle guitar arrangement, 94 bars in 4/4.
+#
+# The source is a condensed cover. Its first verse repeats two 4-bar phrases
+# twice; the arrangement expands those repeats. Section names follow the
+# source markers, with an added Intro marker for the unmarked opening.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 94-bar arrangement (3:08 at 120 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Guitar Theme 1, patterns: [guitar-theme-1]}
+      - {name: Verse 1, patterns: [verse-1a, verse-1a, verse-1b, verse-1b]}
+      - {name: Guitar Theme 2, patterns: [guitar-theme-2]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Post Chorus, patterns: [post-chorus]}
+      - {name: Bridge 1, patterns: [bridge-1]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Bridge 2, patterns: [bridge-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Outro, patterns: [outro]}

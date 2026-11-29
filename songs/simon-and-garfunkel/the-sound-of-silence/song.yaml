@@ -1,0 +1,29 @@
+title: The Sound of Silence
+artist: Simon & Garfunkel
+album: "Sounds of Silence"
+year: 1965
+duration: "3:05"
+arrangement_duration: "3:06"
+tempo_bpm: 107
+time_signature: "4/4"
+key: "F# minor (source in E minor, capo 2)"
+tuning: "Drop D (DADGBE) + capo 2"
+capo: 2
+game_range: "MIDI 40-73 sounding (written 38-71 + capo 2)"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://www.songsterr.com/a/wsa/andrew-francis-the-sound-of-silence-simon-and-garfunkel-fingerstyle-tab-s484165"
+  full_band_reference: "https://www.songsterr.com/a/wsa/simon-and-garfunkel-sound-of-silence-tab-s79618"
+  official_audio: "https://www.youtube.com/watch?v=9O9DaZUS_EU"
+
+variants:
+  full: "Complete 83-bar solo fingerstyle arrangement, 6 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; the original vocals and other guitars are omitted."
+  - "Source uses drop D; capo 2 sounds in F# minor and keeps every note in the game range."
+  - "The source tab marks 86 BPM; 107 BPM is used to match the official recording."
+  - "All 1,052 source notes are preserved; the three trailing empty source bars were trimmed."
+  - "Range 40–73; max six simultaneous notes; max fret 8."
+  - "The primary arrangement is a regular user transcription, not AI-generated."

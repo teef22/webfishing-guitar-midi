@@ -73,6 +73,14 @@ non-commercial use.
   Songsterr fingerstyle arrangement is by `Jim VP`, listed as a Kelly Valleau
   cover; the fuller Sungha Jung arrangement was checked but not used. No
   official score is redistributed.
+- **The Sound of Silence** is written by Paul Simon and performed by Simon &
+  Garfunkel. The Songsterr solo arrangement is by `Andrew Francis`; the
+  full-band tab was used only as a tempo and form reference, and the AI
+  fingerstyle alternate was not used. No official score is redistributed.
+- **Du Hast** is written and performed by Rammstein. The Songsterr fingerstyle
+  arrangement is by `feuer`; the full-band tab was used only as a tempo and
+  form reference. The source is a condensed acoustic cover, and no official
+  score is redistributed.
 - **Good Riddance** is composed by Darren Korb for *Hades* (Supergiant Games)
   and performed by Ashley Barrett. The Songsterr tab is by `Darr`; the
   Ultimate Guitar reference is by `macouta.white`, based on Darren Korb’s
@@ -107,10 +115,10 @@ non-commercial use.
   property of their respective authors. Their data is not redistributed; the
   links are provided for credit and verification.
 - This project is not affiliated with or endorsed by Half Moon Run, Elton John,
-  John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas, Free
-  Throw, CD Projekt Red, Konami, Valve, Naughty Dog, Sony Interactive
-  Entertainment, Team Cherry, Studio MDHR, Supergiant Games, Webfishing,
-  GDWeave, GDPatch, or any listed mod/tool.
+  John Denver’s estate, The Beatles, Apple Corps, The Animals, Kansas,
+  Simon & Garfunkel, Paul Simon, Rammstein, Free Throw, CD Projekt Red, Konami,
+  Valve, Naughty Dog, Sony Interactive Entertainment, Team Cherry, Studio
+  MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

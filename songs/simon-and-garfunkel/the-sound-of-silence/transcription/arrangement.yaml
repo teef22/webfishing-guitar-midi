@@ -1,0 +1,20 @@
+# The Sound of Silence — Simon & Garfunkel
+# Solo fingerstyle guitar arrangement, 83 bars in 4/4.
+#
+# The source has no markers. Section labels are structural: a 4-bar intro
+# and five verses, with the final verse running to bar 83.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 83-bar arrangement (3:06 at 107 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Verse 4, patterns: [verse-4]}
+      - {name: Verse 5, patterns: [verse-5]}
