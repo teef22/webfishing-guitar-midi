@@ -27,6 +27,14 @@ Each song folder contains:
 | [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | Available |
 | [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | Available |
 | [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | Available |
+| [Promise](songs/akira-yamaoka/promise/) | Akira Yamaoka (Silent Hill 2) | Available |
+| [End of Small Sanctuary](songs/akira-yamaoka/end-of-small-sanctuary/) | Akira Yamaoka (Silent Hill 3) | Available |
+| [Waiting for You](songs/akira-yamaoka/waiting-for-you/) | Akira Yamaoka (Silent Hill 4) | Available |
+| [Gwyn, Lord of Cinder](songs/motoi-sakuraba/gwyn-lord-of-cinder/) | Motoi Sakuraba (Dark Souls) | Available |
+| [To Zanarkand](songs/nobuo-uematsu/to-zanarkand/) | Nobuo Uematsu (Final Fantasy X) | Available |
+| [Secunda](songs/jeremy-soule/secunda/) | Jeremy Soule (Skyrim) | Available |
+| [Kyne's Peace](songs/jeremy-soule/kynes-peace/) | Jeremy Soule (Skyrim) | Available |
+| [The Dragonborn Comes](songs/jeremy-soule/the-dragonborn-comes/) | Jeremy Soule (Skyrim) | Available |
 | [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | Available |
 | [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | Available |
 | [City of Tears](songs/christopher-larkin/city-of-tears/) | Christopher Larkin (Hollow Knight) | Available |
@@ -60,6 +68,7 @@ Each song folder contains:
 | [Fields of Gold](songs/sting/fields-of-gold/) | Sting | Available |
 | [Russians](songs/sting/russians/) | Sting | Available |
 | [House of Cards](songs/radiohead/house-of-cards/) | Radiohead | Available |
+| [Neon Lights](songs/demi-lovato/neon-lights/) | Demi Lovato | Available |
 
 See each song's `README.md` for its sources, section map and transcription notes. Source tabs and PDFs are linked, not redistributed.
 

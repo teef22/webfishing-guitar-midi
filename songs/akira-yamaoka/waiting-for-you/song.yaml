@@ -1,0 +1,30 @@
+title: Waiting for You
+artist: Akira Yamaoka
+game: Silent Hill 4: The Room
+year: 2004
+duration: "6:20"
+arrangement_duration: "5:37"
+tempo_bpm: 95
+time_signature: "2/4"
+key: "D# minor (Eb minor)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-78"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_midi: "https://midifind.com/files/x/yamaoka_akira/yamaoka_akira_waiting_for_you/1932-1-0-63972"
+  reference_audio: "https://www.youtube.com/watch?v=XF3xCifQ290"
+
+variants:
+  full: "Complete 267-bar solo guitar arrangement, 8 structural markers"
+
+notes:
+  - "Solo guitar adaptation; Guitar 3 (main rhythm), Intro + Solo + Outro (lead), Sing (vocal melody) and Bass are combined."
+  - "The Vocal pad, Guitar 1/2 and drums are omitted."
+  - "One seven-note overlap and 154 sustains are clipped; all 3,401 attacks are preserved."
+  - "Bass notes below MIDI 40 are raised an octave; lead notes above 79 are lowered."
+  - "Source tempo 95 BPM; 267 bars of 2/4 = 5:37. The full track is 6:20."
+  - "Range 42–78; max six simultaneous notes; max fret 14."
+  - "Source tab uses Eb tuning; the MIDI stores sounding pitches, and this arrangement is standard tuning with no capo."
+  - "The source is a community MIDI, not an official score."

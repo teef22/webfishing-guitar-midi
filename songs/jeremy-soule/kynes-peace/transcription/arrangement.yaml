@@ -1,0 +1,18 @@
+# Kyne's Peace — Jeremy Soule (The Elder Scrolls V: Skyrim)
+# Solo guitar adaptation, 56 bars in 4/4.
+#
+# Section labels follow the source sheet's phrase structure.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete arrangement (3:44 at 60 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-1]}
+      - {name: Theme 2, patterns: [theme-2]}
+      - {name: Theme 3, patterns: [theme-3]}
+      - {name: Outro, patterns: [outro]}

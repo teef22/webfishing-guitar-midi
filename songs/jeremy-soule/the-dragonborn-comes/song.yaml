@@ -1,0 +1,31 @@
+title: The Dragonborn Comes
+artist: Jeremy Soule
+game: The Elder Scrolls V: Skyrim
+year: 2011
+duration: "2:01"
+arrangement_duration: "2:01"
+tempo_bpm: 87
+time_signature: "5/4"
+key: "C# minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 47-78"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_sheet: "https://www.poppiano.org/en/sheet/?id=46825"
+  reference_audio: "https://www.youtube.com/watch?v=4z9TdDCWN7g"
+  chord_reference: "https://tabs.ultimate-guitar.com/tab/malukah/the-dragonborn-comes-tabs-1423606"
+
+variants:
+  full: "Complete 35-bar solo guitar arrangement, 5 structural markers"
+
+notes:
+  - "Solo guitar reduction of the Poppiano sheet of Malukah's version."
+  - "The sheet is in 5/4, C# minor, and contains the complete English verse lyrics."
+  - "The sheet is marked 80 BPM; 87 BPM matches the 2:01 Malukah video."
+  - "The melody is kept in the lower octave; the piano's doubled upper octave is folded down."
+  - "251 guitar attacks; 5 sustains clipped at standard-tuning string conflicts; no attacks dropped."
+  - "Range 47–78; max three simultaneous notes; max fret 14."
+  - "The 2:01 song is the English verse section; the separate Dovahkiin / Sons of Skyrim medley is not included."
+  - "The source is a community piano sheet, not an official score."

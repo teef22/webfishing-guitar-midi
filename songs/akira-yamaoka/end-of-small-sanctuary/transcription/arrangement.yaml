@@ -1,0 +1,19 @@
+# End of Small Sanctuary — Akira Yamaoka (Silent Hill 3)
+# Solo guitar adaptation, 38 bars in 4/4.
+#
+# The source has no section markers. Labels are structural 8-bar
+# blocks, with a 6-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 38-bar arrangement (1:42 at 89 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Outro, patterns: [outro]}

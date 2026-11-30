@@ -1,0 +1,29 @@
+title: End of Small Sanctuary
+artist: Akira Yamaoka
+game: Silent Hill 3
+year: 2003
+duration: "1:42"
+arrangement_duration: "1:42"
+tempo_bpm: 89
+time_signature: "4/4"
+key: "D# minor (Eb minor)"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 47-75"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_midi: "https://vgmusic.com/file/7983535291cd97f1f5cfaa7e149a057c.html"
+  official_audio: "https://www.youtube.com/watch?v=cADH06lKVNA"
+
+variants:
+  full: "Complete 38-bar solo guitar arrangement, 5 structural markers"
+
+notes:
+  - "Solo guitar adaptation; Guitar 1 (rhythm) and Guitar 2 (lead) are combined."
+  - "Guitar 3, drums and reverse cymbal are omitted."
+  - "The two guitar tracks combine to 397 notes; eight are omitted at bars 9, 11, 13 and 15 (four top chord notes and four low B2 notes), leaving 389."
+  - "71 sustains are clipped; all 389 retained attacks are preserved."
+  - "The source tab uses Eb tuning; the MIDI stores sounding pitches, and this arrangement uses standard tuning with no capo."
+  - "Range 47–75; max five simultaneous notes; max fret 11."
+  - "The source is a community MIDI, not an official score."

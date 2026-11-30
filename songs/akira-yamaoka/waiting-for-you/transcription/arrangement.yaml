@@ -1,0 +1,22 @@
+# Waiting for You — Akira Yamaoka (Silent Hill 4: The Room)
+# Solo guitar adaptation, 267 bars in 2/4.
+#
+# The source has no section markers. Labels are structural: a 27-bar
+# intro, six 32-bar parts, and a 48-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 267-bar arrangement (5:37 at 95 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Outro, patterns: [outro]}

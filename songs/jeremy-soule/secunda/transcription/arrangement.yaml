@@ -1,0 +1,17 @@
+# Secunda — Jeremy Soule (The Elder Scrolls V: Skyrim)
+# Solo guitar adaptation, 54 bars in 3/4.
+#
+# Section labels follow the source sheet's phrase structure.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete arrangement (1:48 at 90 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme A, patterns: [theme-a]}
+      - {name: Theme B, patterns: [theme-b]}
+      - {name: Coda, patterns: [coda]}

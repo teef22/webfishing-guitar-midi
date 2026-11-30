@@ -1,0 +1,22 @@
+# To Zanarkand — Nobuo Uematsu (Final Fantasy X)
+# Solo guitar adaptation, 92 bars in 3/4.
+#
+# Section labels follow the source's repeated theme: intro, theme A,
+# bridge, theme B, theme A reprise, climax, final theme and outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 92-bar arrangement (3:04 at 90 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme A, patterns: [theme-a]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Theme B, patterns: [theme-b]}
+      - {name: Theme A (reprise), patterns: [theme-a-reprise]}
+      - {name: Climax, patterns: [climax]}
+      - {name: Final Theme, patterns: [final-theme]}
+      - {name: Outro, patterns: [outro]}

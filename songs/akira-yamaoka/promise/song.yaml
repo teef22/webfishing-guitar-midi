@@ -1,0 +1,29 @@
+title: Promise
+artist: Akira Yamaoka
+game: Silent Hill 2
+year: 2001
+duration: "4:39"
+arrangement_duration: "4:30"
+tempo_bpm: 87
+time_signature: "4/4"
+key: "A minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-76"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_midi: "https://vgmusic.com/file/6bcb3ecc0fed167ed7c1c35087703549.html"
+  official_audio: "https://www.youtube.com/watch?v=7M_2aAIebwo"
+
+variants:
+  full: "Complete 95-bar solo guitar arrangement, 11 structural markers"
+
+notes:
+  - "Solo guitar adaptation; nylon guitar, verse lead and bass are combined."
+  - "The doubled acoustic, icy guitar, strings and drums are omitted."
+  - "Bass notes below MIDI 40 are raised an octave."
+  - "77 notes are clipped at bar ends and 96 sustains at string conflicts; all 1,351 attacks are preserved."
+  - "The closing ritardando is approximated with tempo changes at bars 93, 94 and 95."
+  - "Range 40–76; max five simultaneous notes; max fret 12."
+  - "The source is a community MIDI sequenced by fatalM4, not an official score."

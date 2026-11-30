@@ -1,0 +1,30 @@
+title: Kyne's Peace
+artist: Jeremy Soule
+game: The Elder Scrolls V: Skyrim
+year: 2011
+duration: "3:50"
+arrangement_duration: "3:44"
+tempo_bpm: 60
+time_signature: "4/4"
+key: "G minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 41-79"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_sheet: "https://drive.google.com/file/d/1hejPk8ajH2RsLFehvCeMDlpbGaClTLf-/view"
+  reference_audio: "https://www.youtube.com/watch?v=LbNMvsSRThw"
+  guitar_reference: "https://www.youtube.com/watch?v=qdQ9rig7kug"
+
+variants:
+  full: "Complete 56-bar solo guitar arrangement, 5 structural markers"
+
+notes:
+  - "Solo guitar reduction of Voryn's 56-bar piano sheet."
+  - "The sheet is in 4/4 at 60 BPM, key G minor."
+  - "A first-pass OMR extraction was corrected against the sheet; the block chords, bass line and melody were checked bar by bar."
+  - "352 guitar attacks; 8 octave displacements; 3 sustains clipped at standard-tuning string conflicts; no attacks dropped."
+  - "Range 41–79; max six simultaneous notes; max fret 15."
+  - "The official recording is about 3:50; the arrangement follows the sheet's 60 BPM and is 3:44."
+  - "The source is a community piano arrangement, not an official score."

@@ -1,0 +1,30 @@
+title: To Zanarkand
+artist: Nobuo Uematsu
+game: Final Fantasy X
+year: 2001
+duration: "3:05"
+arrangement_duration: "3:04"
+tempo_bpm: 90
+time_signature: "3/4"
+key: "E minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 42-79"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_midi: "https://vgmusic.com/file/a7cc943db694449de4cdeeb5c608273b.html"
+  reference_audio: "https://www.youtube.com/watch?v=QQq0zv_JXEk"
+
+variants:
+  full: "Complete 92-bar solo guitar arrangement, 8 structural markers"
+
+notes:
+  - "Solo guitar reduction of the complete 92-bar piano transcription."
+  - "The source is a VGMusic piano MIDI sequenced by MysticFirelizard from Ichigo's Sheet Music; 808 piano notes in 3/4."
+  - "27 unison duplicates are merged; all 781 remaining attacks are preserved."
+  - "87 source notes outside MIDI 40–79 are octave-folded into range; 12 more are displaced an octave to resolve string conflicts."
+  - "89 sustains are clipped at standard-tuning string conflicts; no attacks are dropped."
+  - "Range 42–79; max five simultaneous notes; max fret 15."
+  - "The source MIDI is fixed at 80 BPM; 90 BPM matches the 3:05 official track length."
+  - "The source is a community piano transcription, not an official score."

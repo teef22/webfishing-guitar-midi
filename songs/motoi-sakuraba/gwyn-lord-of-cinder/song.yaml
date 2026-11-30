@@ -1,0 +1,28 @@
+title: Gwyn, Lord of Cinder
+artist: Motoi Sakuraba
+game: Dark Souls
+year: 2011
+duration: "3:38"
+arrangement_duration: "3:38"
+tempo_bpm: 89
+time_signature: "3/4"
+key: "A minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 45-79"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_tab: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/dark-souls-gwyn-lord-of-cinder-tabs-2135735"
+  reference_audio: "https://www.youtube.com/watch?v=3bqLGebDRIY"
+
+variants:
+  full: "Complete 108-bar solo guitar arrangement, 9 structural markers"
+
+notes:
+  - "Solo guitar adaptation of Isac Saleh's open Cmaj9/E arrangement."
+  - "The source tab uses open Cmaj9/E tuning (EBDGCE) with capo 5; the sounding pitches are reconstructed for standard tuning, no capo."
+  - "The tab's six-slot grid is quantized to eighth notes; on-beat notes are held one beat."
+  - "109 sustains are clipped at standard-tuning string conflicts; all 879 attacks are preserved."
+  - "Range 45–79; max four simultaneous notes; max fret 15."
+  - "The source tab is a community arrangement, not an official score."

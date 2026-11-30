@@ -1,0 +1,25 @@
+# Promise — Akira Yamaoka (Silent Hill 2)
+# Solo guitar adaptation, 95 bars in 4/4.
+#
+# The source has no section markers. Labels are structural: a 12-bar
+# intro, nine 8-bar parts, and an 11-bar outro with the ritardando.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 95-bar arrangement (4:30 at 87 BPM with ritardando).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Part 7, patterns: [part-7]}
+      - {name: Part 8, patterns: [part-8]}
+      - {name: Part 9, patterns: [part-9]}
+      - {name: Outro, patterns: [outro]}

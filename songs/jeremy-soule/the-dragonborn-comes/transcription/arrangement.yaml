@@ -1,0 +1,18 @@
+# The Dragonborn Comes — Jeremy Soule (The Elder Scrolls V: Skyrim)
+# Solo guitar adaptation, 35 bars in 5/4.
+#
+# Section labels follow the song’s English verses.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 35-bar arrangement (2:01 at 87 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Verse 3, patterns: [verse-3]}
+      - {name: Verse 4, patterns: [verse-4]}

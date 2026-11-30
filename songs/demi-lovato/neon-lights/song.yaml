@@ -1,0 +1,31 @@
+title: Neon Lights
+artist: Demi Lovato
+album: "Demi"
+year: 2013
+duration: "3:53"
+arrangement_duration: "3:50"
+tempo_bpm: 125
+time_signature: "4/4"
+key: "A major"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-78"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://midisfree.com/download/demi-lovato-neon-lights-mid/"
+  official_audio: "https://www.youtube.com/watch?v=KgENp3WX11I"
+
+variants:
+  full: "Complete 120-bar solo fingerstyle arrangement, 8 structural markers"
+
+notes:
+  - "Solo fingerstyle guitar; uses the MIDI's melody (lead synth), harmony (piano) and bass tracks."
+  - "Drums and percussion are omitted."
+  - "The source is a backing-track MIDI: its lead synth enters at the chorus. The verse sections are chord-based; the original vocal line is not in the source."
+  - "Four harmony notes are omitted at dense overlaps; 19 sustains are clipped."
+  - "All 790 used attacks are preserved; the only pitch changes are octave adjustments for range."
+  - "Melody notes above MIDI 79 are lowered an octave; harmony notes below 40 are raised an octave."
+  - "Source tempo 125 BPM; 120 bars = 3:50. The single is 3:53."
+  - "Range 40–78; max six simultaneous notes; max fret 14."
+  - "The source is a community backing-track MIDI, not an official score."

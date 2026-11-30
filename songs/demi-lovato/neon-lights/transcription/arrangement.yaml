@@ -1,0 +1,22 @@
+# Neon Lights — Demi Lovato
+# Solo fingerstyle guitar arrangement, 120 bars in 4/4.
+#
+# The source MIDI has no section markers. Labels are structural:
+# a 10-bar intro, six 16-bar parts, and a 14-bar outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 120-bar arrangement (3:50 at 125 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Outro, patterns: [outro]}

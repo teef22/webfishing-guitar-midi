@@ -1,0 +1,29 @@
+title: Secunda
+artist: Jeremy Soule
+game: The Elder Scrolls V: Skyrim
+year: 2011
+duration: "2:03"
+arrangement_duration: "1:48"
+tempo_bpm: 90
+time_signature: "3/4"
+key: "G minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-79"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_sheet: "https://joycemusic1.com/wp-content/uploads/2012/07/skyrim-secunda-piano-transcription.pdf"
+  reference_audio: "https://www.youtube.com/watch?v=VPgZFgOvJDE"
+
+variants:
+  full: "Complete 54-bar solo guitar arrangement, 4 structural markers"
+
+notes:
+  - "Solo guitar reduction of Joyce Leong's 52-bar piano transcription."
+  - "The sheet is in 3/4 at 90 BPM, key G minor, with a one-bar pickup."
+  - "A first-pass OMR extraction was corrected against the sheet; the first eight bars of the melody were transposed up an octave to match the written register."
+  - "446 guitar attacks; 15 octave displacements; 14 sustains clipped at standard-tuning string conflicts; no attacks dropped."
+  - "Range 40–79; max five simultaneous notes; max fret 15."
+  - "The official track is 2:03 with an ambient tail; the arrangement follows the 52-bar sheet and is 1:48."
+  - "The source is a community piano transcription, not an official score."

@@ -1,0 +1,23 @@
+# Gwyn, Lord of Cinder — Motoi Sakuraba (Dark Souls)
+# Solo guitar adaptation, 108 bars in 3/4.
+#
+# The source tab has no section markers. Labels are structural 12-bar
+# blocks.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 108-bar arrangement (3:38 at 89 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Part 1, patterns: [part-1]}
+      - {name: Part 2, patterns: [part-2]}
+      - {name: Part 3, patterns: [part-3]}
+      - {name: Part 4, patterns: [part-4]}
+      - {name: Part 5, patterns: [part-5]}
+      - {name: Part 6, patterns: [part-6]}
+      - {name: Part 7, patterns: [part-7]}
+      - {name: Outro, patterns: [outro]}
