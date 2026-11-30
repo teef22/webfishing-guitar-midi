@@ -1,0 +1,22 @@
+# Mary on a Cross — Ghost
+# Solo guitar adaptation, 127 bars in 4/4.
+#
+# Section labels follow the song form: intro, verses, choruses,
+# bridge and outro.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo guitar arrangement
+    description: Complete 127-bar arrangement (3:54 at 130 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-1]}
+      - {name: Chorus 1, patterns: [chorus-1]}
+      - {name: Verse 2, patterns: [verse-2]}
+      - {name: Chorus 2, patterns: [chorus-2]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Chorus 3, patterns: [chorus-3]}
+      - {name: Outro, patterns: [outro]}

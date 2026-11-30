@@ -67,6 +67,17 @@ non-commercial use.
   V: Skyrim* (Bethesda Softworks). The reference performance is by Malukah; the
   piano sheet is a Poppiano community arrangement. The solo reduction and
   fingering are this repository’s work. No official score is redistributed.
+- **Fallen Kingdom** is a *Minecraft* fan parody by CaptainSparklez (Jordan
+  Maron) and TryHardNinja, based on Coldplay’s “Viva la Vida”. The melody and
+  form come from an Online Sequencer community arrangement; the chord tab is
+  by an Ultimate Guitar contributor. The solo reduction and fingering are this
+  repository’s work. No official score is redistributed. The song is not
+  official *Minecraft* game music.
+- **Mary on a Cross** is by Ghost, written by A Ghoul Writer, Salem Al Fakir
+  and Vincent Pontare. The melody and accompaniment come from a community
+  piano sequence on Online Sequencer; the chord reference is by
+  ChordLines/Ultimate Guitar. The solo reduction and fingering are this
+  repository’s work. No official score is redistributed.
 - **Hollow Knight - Main Theme** is composed by Christopher Larkin for *Hollow
   Knight* (Team Cherry). The Songsterr fingerstyle arrangement is by
   `Lukasz Kapuscinski`; the simpler 3/4 and popular 4/4 alternates were not
@@ -208,9 +219,10 @@ non-commercial use.
   Square Enix, Toby Fox, Eric Clapton, Sting, Dominic Miller, Shogo Sakai,
   Nintendo, Steve Lacy, Free Throw, CD Projekt Red, Konami, Akira Yamaoka,
   Motoi Sakuraba, Nobuo Uematsu, Jeremy Soule, Bethesda Softworks, Malukah,
-  Poppiano, FromSoftware, Valve, Naughty Dog, Sony Interactive Entertainment,
-  Team Cherry, Studio MDHR, Supergiant Games, Webfishing, GDWeave, GDPatch, or
-  any listed mod/tool.
+  Poppiano, CaptainSparklez, TryHardNinja, Coldplay, Mojang, Microsoft, Ghost,
+  Universal Music, FromSoftware, Valve, Naughty Dog, Sony Interactive
+  Entertainment, Team Cherry, Studio MDHR, Supergiant Games, Webfishing,
+  GDWeave, GDPatch, or any listed mod/tool.
 
 The MIT license in `LICENSE` covers the generator and verification code. It
 does not grant rights to the underlying songs or third-party tabs. If a rights

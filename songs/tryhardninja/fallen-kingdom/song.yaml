@@ -1,0 +1,31 @@
+title: Fallen Kingdom
+artist: TryHardNinja
+game: Minecraft
+year: 2012
+duration: "4:06"
+arrangement_duration: "4:05"
+tempo_bpm: 137
+time_signature: "4/4"
+key: "C# minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 41-79"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_midi: "https://onlinesequencer.net/2195130"
+  chord_reference: "https://tabs.ultimate-guitar.com/tab/captainsparklez/fallen-kingdom-chords-2485680"
+  reference_audio: "https://www.youtube.com/watch?v=I-sH53vXP2A"
+  original_song: "https://www.youtube.com/watch?v=dvgZkm1xWPE"
+
+variants:
+  full: "Complete 140-bar solo guitar arrangement, 12 structural markers"
+
+notes:
+  - "Solo guitar adaptation of the Minecraft parody by TryHardNinja and CaptainSparklez."
+  - "The melody is taken from Online Sequencer sequence 2195130, track 23; the chords follow its C#–D#–G#–Fm loop and the Ultimate Guitar chord tab."
+  - "The parody is based on Coldplay's 'Viva la Vida'; only the Fallen Kingdom melody and lyrics are transcribed."
+  - "848 guitar attacks; 2 sustains clipped at standard-tuning string conflicts; no attacks dropped."
+  - "Range 41–79; max five simultaneous notes; max fret 15."
+  - "140 bars of 4/4 at 137 BPM = 4:05, matching the 4:06 CaptainSparklez video."
+  - "The source is a community sequence and chord tab, not an official score."

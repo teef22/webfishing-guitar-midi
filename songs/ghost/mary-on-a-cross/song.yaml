@@ -1,0 +1,31 @@
+title: Mary on a Cross
+artist: Ghost
+album: "Seven Inches of Satanic Panic"
+year: 2019
+duration: "4:05"
+arrangement_duration: "3:54"
+tempo_bpm: 130
+time_signature: "4/4"
+key: "G# minor"
+tuning: "EADGBE (standard)"
+capo: 0
+game_range: "MIDI 40-78"
+arrangement: "solo guitar adaptation"
+
+sources:
+  primary_arrangement: "https://onlinesequencer.net/5217491"
+  official_audio: "https://www.youtube.com/watch?v=k5mX3NkA7jM"
+  chord_reference: "https://www.chordlines.com/ghost/mary-on-a-cross"
+
+variants:
+  full: "Complete 127-bar solo guitar arrangement, 8 structural markers"
+
+notes:
+  - "Solo guitar adaptation of Ghost's 'Mary on a Cross'."
+  - "The melody and broken-chord accompaniment are extracted from Online Sequencer piano cover 5217491 (tracks 41 and 43)."
+  - "Chords cross-checked against the ChordLines/Ultimate Guitar tab (G#m, B, F#, C#m, E, D#m)."
+  - "1,862 guitar attacks; 49 notes octave-displaced into range; 5 sustains clipped at standard-tuning string conflicts; no attacks dropped."
+  - "Range 40–78; max five simultaneous notes; max fret 14."
+  - "127 bars of 4/4 at 130 BPM = 3:54; the official track is 4:05."
+  - "The original vocals, drums and bass are omitted."
+  - "The source is a community piano sequence, not an official score."

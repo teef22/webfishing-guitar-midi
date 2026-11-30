@@ -35,6 +35,8 @@ Each song folder contains:
 | [Secunda](songs/jeremy-soule/secunda/) | Jeremy Soule (Skyrim) | Available |
 | [Kyne's Peace](songs/jeremy-soule/kynes-peace/) | Jeremy Soule (Skyrim) | Available |
 | [The Dragonborn Comes](songs/jeremy-soule/the-dragonborn-comes/) | Jeremy Soule (Skyrim) | Available |
+| [Fallen Kingdom](songs/tryhardninja/fallen-kingdom/) | TryHardNinja / CaptainSparklez (Minecraft) | Available |
+| [Mary on a Cross](songs/ghost/mary-on-a-cross/) | Ghost | Available |
 | [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | Available |
 | [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | Available |
 | [City of Tears](songs/christopher-larkin/city-of-tears/) | Christopher Larkin (Hollow Knight) | Available |
