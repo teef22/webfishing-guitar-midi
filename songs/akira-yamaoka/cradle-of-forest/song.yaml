@@ -1,0 +1,31 @@
+title: Cradle of Forest
+artist: Akira Yamaoka
+performer: "Joe Romersa; Mary Elizabeth McGlynn"
+game: "Silent Hill 4: The Room"
+year: 2004
+duration: "6:30"
+arrangement_duration: "6:30"
+tempo_bpm: 75
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "E minor / G major"
+game_range: "MIDI 40-72"
+arrangement: "solo fingerstyle reduction"
+
+sources:
+  primary_chords: "https://tabs.ultimate-guitar.com/tab/akira-yamaoka/cradle-of-forest-chords-1419441"
+  rhythm_tab: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/silent-hill-4-cradle-of-forest-tabs-950917"
+  rhythm_sheet: "http://musicnoteslib.com/file/136766/Akira_Yamaoka-Cradle_Of_Forest.pdf"
+  lead_sheet: "http://musicnoteslib.com/file/108669/Yamaoka_Akira-Cradel_Of_Forest.pdf"
+  official_audio: "https://www.youtube.com/watch?v=9f4aWcnUXbo"
+  lyrics_timings: "https://gamefaqs.gamespot.com/ps2/919554-silent-hill-4-the-room/faqs/41466"
+
+variants:
+  full: "Complete 122-bar solo fingerstyle reduction, 11 markers"
+
+notes:
+  - "Solo fingerstyle reduction; vocals, lead guitar, bass, drums and production are reduced to one guitar part."
+  - "Chords and form follow the source guitar charts; the vocal melody was transcribed from an isolated vocal stem."
+  - "122 bars at 75 BPM, matching the 6:30 track."
+  - "Range 40–72; max four simultaneous notes; all 912 notes are used."
