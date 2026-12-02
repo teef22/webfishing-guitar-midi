@@ -1,0 +1,28 @@
+title: Not Tomorrow
+artist: Akira Yamaoka
+game: Silent Hill
+year: 1999
+duration: "1:39"
+arrangement_duration: "1:39"
+tempo_bpm: 90
+time_signature: "4/4"
+tuning: "EADGBE (standard), capo 3"
+capo: 3
+key: "G minor / Bb major"
+game_range: "MIDI 46-79"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://gametabs.net/tabs/silent-hill/not-tomorrow-4"
+  sheet_reference: "https://musescore.com/user/12441371/scores/3067121"
+  official_audio: "https://www.youtube.com/watch?v=a__RPWzjU04"
+  soundtrack_reference: "https://musicbrainz.org/release/0ceb624b-5325-4478-9f51-290dfb57fa0f"
+
+variants:
+  full: "Complete 37-bar solo fingerstyle arrangement, 6 markers"
+
+notes:
+  - "Solo fingerstyle guitar with capo 3; standard tuning."
+  - "Source: Gametabs arrangement by NorthStar (N0Stars); the first page's 37 bars are the complete 1:39 form."
+  - "Hammer-ons and pull-offs are simplified; the coda's natural harmonics are encoded as fret-12 notes."
+  - "Range 46–79; max six simultaneous notes; all 467 notes are used."

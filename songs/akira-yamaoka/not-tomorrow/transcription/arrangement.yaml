@@ -1,0 +1,13 @@
+version: 1
+patterns_file: patterns.yaml
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 37-bar arrangement (1:39 at 90 BPM), capo 3.
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Theme 1, patterns: [theme-a]}
+      - {name: Theme 2, patterns: [theme-b]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Theme 3, patterns: [theme-c]}
+      - {name: Coda, patterns: [coda]}
