@@ -1,0 +1,16 @@
+version: 1
+patterns_file: patterns.yaml
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 70-bar reduction (3:11 at 88 BPM).
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-a]}
+      - {name: Chorus 1, patterns: [chorus-a]}
+      - {name: Interlude, patterns: [interlude]}
+      - {name: Verse 2, patterns: [verse-b]}
+      - {name: Bridge, patterns: [bridge]}
+      - {name: Believe, patterns: [believe]}
+      - {name: Chorus 2, patterns: [chorus-b]}
+      - {name: Outro, patterns: [outro]}

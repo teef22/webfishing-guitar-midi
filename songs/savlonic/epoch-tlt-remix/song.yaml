@@ -1,0 +1,30 @@
+title: Epoch (The Living Tombstone Remix)
+artist: Savlonic
+remixer: The Living Tombstone
+year: 2016
+duration: "3:11"
+arrangement_duration: "3:11"
+tempo_bpm: 88
+original_tempo_bpm: 176
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "D minor"
+game_range: "MIDI 41-72"
+arrangement: "solo fingerstyle reduction"
+
+sources:
+  primary_chords: "https://tabs.ultimate-guitar.com/tab/the-living-tombstone/epoch-chords-1929757"
+  official_audio: "https://www.youtube.com/watch?v=K3m3_7RoGZk"
+  remix_reference: "https://the-living-tombstone.fandom.com/wiki/Epoch"
+  lyrics: "https://genius.com/Savlonic-epoch-the-living-tombstone-remix-lyrics"
+  tempo_key_reference: "https://tunebat.com/Info/Epoch-The-Living-Tombstone-Remix-Savlonic/5ii47WNgG31ZYDMlGkIfmU"
+
+variants:
+  full: "Complete 70-bar solo fingerstyle reduction, 9 source markers"
+
+notes:
+  - "Solo fingerstyle reduction; vocals, synth leads, drums, bass timbre and production are omitted or folded into the guitar part."
+  - "Chords and form follow the published chord chart; the vocal melody was transcribed from an isolated vocal stem."
+  - "70 bars at 88 BPM; the production moves at a double-time 176 BPM pulse."
+  - "Range 41–72; max four simultaneous notes; all 601 notes are used."
