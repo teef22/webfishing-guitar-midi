@@ -1,0 +1,8 @@
+version: 1
+patterns_file: patterns.yaml
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: 48-bar melody-and-chords reduction, 2:44 at 70 BPM.
+    sections:
+      - {name: Theme, patterns: [full]}

@@ -1,0 +1,28 @@
+title: "Silent Hill (Main Theme)"
+artist: Akira Yamaoka
+game: Silent Hill
+year: 1999
+duration: "2:51"
+arrangement_duration: "2:44"
+tempo_bpm: 70
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "E minor / G major"
+game_range: "MIDI 40-77"
+arrangement: "solo fingerstyle arrangement"
+
+sources:
+  primary_melody: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/silent-hill-theme-tabs-1759874"
+  chords: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/silent-hill-theme-tabs-1761937"
+  official_audio: "https://www.youtube.com/watch?v=mdqNshgDwtQ"
+  in_game_audio: "https://www.youtube.com/watch?v=T_BhLbB3M9A"
+
+variants:
+  full: "Complete 48-bar melody-and-chords reduction"
+
+notes:
+  - "Solo fingerstyle guitar; the mandolin tremolo melody is written as repeated eighth notes on the high E string."
+  - "Chords are a guitar reduction of the source harmony: Em9, D, Cadd9, Asus2, B7, Dm/A, F and C."
+  - "48 bars at 70 BPM, 2:44."
+  - "Range 40–77; max three simultaneous notes; all 624 notes are used."
