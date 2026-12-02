@@ -1,0 +1,24 @@
+# Want You Gone — Jonathan Coulton (Portal 2)
+# Solo fingerstyle guitar arrangement, 56 bars.
+#
+# The source tab writes 43 bars with first/second endings and a D.S. al Coda.
+# This file expands that roadmap into the performed form. Markers are placed at
+# the start of each sung section; the D.S. continuation is labelled separately.
+
+version: 1
+patterns_file: patterns.yaml
+
+variants:
+  full:
+    title: Full solo fingerstyle arrangement
+    description: Complete 56-bar form (2:14 at 100 BPM), including the D.S. al Coda.
+    sections:
+      - {name: Intro, patterns: [intro]}
+      - {name: Verse 1, patterns: [verse-a, verse-b, verse-c, verse-d1, verse-d2]}
+      - {name: Chorus 1, patterns: [chorus-a, chorus-b, chorus-c, chorus-d]}
+      - {name: Verse 2, patterns: [verse-a, verse-b, verse-c, verse-d1, verse-d2]}
+      - {name: Chorus 2, patterns: [bridge, chorus-2a, chorus-2b, chorus-2c, chorus-2d]}
+      - {name: Verse 3, patterns: [verse-3a, verse-3b, verse-3c]}
+      - {name: Verse 3 (cont.), patterns: [verse-b, verse-c, verse-d1]}
+      - {name: Chorus 3, patterns: [chorus-3a, chorus-2b, chorus-2c, chorus-2d]}
+      - {name: Outro, patterns: [tag, tag, outro]}

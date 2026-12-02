@@ -1,0 +1,30 @@
+title: Want You Gone
+artist: Jonathan Coulton
+performer: Ellen McLain
+game: Portal 2
+year: 2011
+duration: "2:21"
+arrangement_duration: "2:14"
+tempo_bpm: 100
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "A major"
+game_range: "MIDI 40-70"
+arrangement: "solo fingerstyle guitar"
+
+sources:
+  primary_arrangement: "https://gametabs.net/tabs/portal-2/want-you-gone"
+  official_sheet_music: "https://www.musicnotes.com/sheetmusic/jonathan-coulton/want-you-gone/MN0132175"
+  full_song_reference: "https://tabs.ultimate-guitar.com/tab/misc-computer-games/portal-2-want-you-gone-tabs-1049813"
+  chord_reference: "https://tabs.ultimate-guitar.com/tab/jonathan-coulton/want-you-gone-chords-1058903"
+  official_audio: "https://theportalwiki.com/wiki/Want_You_Gone"
+
+variants:
+  full: "Complete 56-bar solo fingerstyle arrangement, 9 source markers"
+
+notes:
+  - "Solo fingerstyle guitar; vocals, bass, drums and percussion omitted."
+  - "The source tab's 43 written bars use first/second endings and a D.S. al Coda; the performed form is expanded in arrangement.yaml."
+  - "Range 40–70; max five simultaneous notes; all 656 notes are used."
+  - "The official track is 2:21; the 56-bar arrangement is 2:14 at 100 BPM. Section boundaries align; the record holds the final chord longer."
