@@ -27,10 +27,28 @@ non-commercial use.
   performed by Ellen McLain as GLaDOS. The Songsterr fingerstyle arrangement is
   by `Anthony Ventura`; the standard-tuning derivative is by `Trident2` and was
   not used. No official score is redistributed.
+- **Want You Gone** is written by Jonathan Coulton for *Portal 2* (Valve) and
+  performed by Ellen McLain as GLaDOS. The Gametabs solo fingerstyle
+  arrangement is by Justin Lincoln (`@Kabukibear`); no official score is
+  redistributed.
 - **The Last of Us - Main Theme** is composed by Gustavo Santaolalla for *The
   Last of Us* (Naughty Dog / Sony Interactive Entertainment). The Songsterr
   classical-guitar arrangement is by `Ivan804`; the alternate arrangement is by
   `Darr` and was not used. No official score is redistributed.
+- **Not Tomorrow** is composed by Akira Yamaoka for *Silent Hill* (Konami /
+  Team Silent). The Gametabs solo fingerstyle arrangement is by NorthStar
+  (`@N0Stars`); the coda’s natural harmonics are encoded as fret-12 notes. No
+  official score is redistributed.
+- **Silent Hill (Main Theme)** is composed by Akira Yamaoka for *Silent Hill*
+  (Konami / Team Silent). The melody and chord reductions are from Ultimate
+  Guitar community tabs; the original sound is a sampled mandolin patch. The
+  solo adaptation and fingering are this repository’s work. No official score
+  is redistributed.
+- **Never Forgive Me, Never Forget Me** is composed by Akira Yamaoka for
+  *Silent Hill 3* (Konami / Team Silent). The chord reference is from ChordU
+  and the length reference is a community MuseScore piano arrangement; the
+  solo reduction and fingering are this repository’s work. No official score
+  is redistributed.
 - **Theme of Laura** is composed by Akira Yamaoka for *Silent Hill 2* (Konami /
   Team Silent). The Songsterr multi-track tab is by `Arman Duiseyev`; the solo
   cover reference is by William Saffier Geesdorf. No official score is
@@ -46,6 +64,11 @@ non-commercial use.
   Room* (Konami / Team Silent), with vocals by Mary Elizabeth McGlynn. The
   source is a community MIDI on MidiFind; the solo reduction and fingering are
   this repository’s work. No official score is redistributed.
+- **Cradle of Forest** is composed by Akira Yamaoka for *Silent Hill 4: The
+  Room* (Konami / Team Silent), with lyrics by Hiroyuki Owaku and Joe Romersa
+  and vocals by Joe Romersa and Mary Elizabeth McGlynn. The community guitar
+  charts are from Ultimate Guitar and MusicNotesLib; the solo reduction and
+  fingering are this repository’s work. No official score is redistributed.
 - **Gwyn, Lord of Cinder** is composed by Motoi Sakuraba for *Dark Souls*
   (FromSoftware / Namco Bandai). The solo guitar arrangement is by Isac Saleh;
   the MIDI reconstructs its open-tuning sounding pitches in standard tuning. No
@@ -78,6 +101,11 @@ non-commercial use.
   piano sequence on Online Sequencer; the chord reference is by
   ChordLines/Ultimate Guitar. The solo reduction and fingering are this
   repository’s work. No official score is redistributed.
+- **Epoch (The Living Tombstone Remix)** is written and performed by Savlonic
+  and remixed by The Living Tombstone. The chord chart is by `Quite_` on
+  Ultimate Guitar; the vocal melody was transcribed from an isolated vocal
+  stem. The solo reduction and fingering are this repository’s work. No
+  official score or tab is redistributed.
 - **Hollow Knight - Main Theme** is composed by Christopher Larkin for *Hollow
   Knight* (Team Cherry). The Songsterr fingerstyle arrangement is by
   `Lukasz Kapuscinski`; the simpler 3/4 and popular 4/4 alternates were not

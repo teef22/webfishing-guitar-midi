@@ -25,17 +25,23 @@ Each song folder contains:
 | [The Wolven Storm](songs/marcin-przybylowicz/the-wolven-storm/) | Marcin Przybyłowicz (The Witcher 3) | Available |
 | [Snake Eater](songs/norihiko-hibino/snake-eater/) | Norihiko Hibino (Metal Gear Solid 3) | Available |
 | [Still Alive](songs/jonathan-coulton/still-alive/) | Jonathan Coulton (Portal) | Available |
+| [Want You Gone](songs/jonathan-coulton/want-you-gone/) | Jonathan Coulton (Portal 2) | Available |
 | [The Last of Us - Main Theme](songs/gustavo-santaolalla/the-last-of-us-main-theme/) | Gustavo Santaolalla | Available |
+| [Not Tomorrow](songs/akira-yamaoka/not-tomorrow/) | Akira Yamaoka (Silent Hill) | Available |
+| [Silent Hill (Main Theme)](songs/akira-yamaoka/silent-hill-main-theme/) | Akira Yamaoka (Silent Hill) | Available |
+| [Never Forgive Me, Never Forget Me](songs/akira-yamaoka/never-forgive-me-never-forget-me/) | Akira Yamaoka (Silent Hill 3) | Available |
 | [Theme of Laura](songs/akira-yamaoka/theme-of-laura/) | Akira Yamaoka (Silent Hill 2) | Available |
 | [Promise](songs/akira-yamaoka/promise/) | Akira Yamaoka (Silent Hill 2) | Available |
 | [End of Small Sanctuary](songs/akira-yamaoka/end-of-small-sanctuary/) | Akira Yamaoka (Silent Hill 3) | Available |
 | [Waiting for You](songs/akira-yamaoka/waiting-for-you/) | Akira Yamaoka (Silent Hill 4) | Available |
+| [Cradle of Forest](songs/akira-yamaoka/cradle-of-forest/) | Akira Yamaoka (Silent Hill 4) | Available |
 | [Gwyn, Lord of Cinder](songs/motoi-sakuraba/gwyn-lord-of-cinder/) | Motoi Sakuraba (Dark Souls) | Available |
 | [To Zanarkand](songs/nobuo-uematsu/to-zanarkand/) | Nobuo Uematsu (Final Fantasy X) | Available |
 | [Secunda](songs/jeremy-soule/secunda/) | Jeremy Soule (Skyrim) | Available |
 | [Kyne's Peace](songs/jeremy-soule/kynes-peace/) | Jeremy Soule (Skyrim) | Available |
 | [The Dragonborn Comes](songs/jeremy-soule/the-dragonborn-comes/) | Jeremy Soule (Skyrim) | Available |
 | [Fallen Kingdom](songs/tryhardninja/fallen-kingdom/) | TryHardNinja / CaptainSparklez (Minecraft) | Available |
+| [Epoch (TLT Remix)](songs/savlonic/epoch-tlt-remix/) | Savlonic / The Living Tombstone | Available |
 | [Mary on a Cross](songs/ghost/mary-on-a-cross/) | Ghost | Available |
 | [Hollow Knight - Main Theme](songs/christopher-larkin/hollow-knight-main-theme/) | Christopher Larkin (Hollow Knight) | Available |
 | [Dirtmouth](songs/christopher-larkin/dirtmouth/) | Christopher Larkin (Hollow Knight) | Available |
