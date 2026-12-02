@@ -1,0 +1,27 @@
+title: Never Forgive Me, Never Forget Me
+artist: Akira Yamaoka
+game: "Silent Hill 3"
+year: 2003
+duration: "2:19"
+arrangement_duration: "2:20"
+tempo_bpm: 70
+time_signature: "4/4"
+tuning: "EADGBE (standard)"
+capo: 0
+key: "D minor"
+game_range: "MIDI 43-79"
+arrangement: "solo fingerstyle reduction"
+
+sources:
+  chords: "https://chordu.com/chords-tabs-silent-hill-3-ost-never-forgive-me-never-forget-me-id__r2ozeKBG20"
+  sheet_reference: "https://musescore.com/user/5249271/scores/5162639"
+  official_audio: "https://www.youtube.com/watch?v=_r2ozeKBG20"
+
+variants:
+  full: "Complete 41-bar D-minor arpeggio and melody reduction"
+
+notes:
+  - "Solo fingerstyle reduction; the piano arpeggio and high melody are folded into one guitar part."
+  - "The high melody enters in the second half; the opening is the D-minor arpeggio."
+  - "41 bars at 70 BPM, 2:20."
+  - "Range 43–79; max three simultaneous notes; all 256 notes are used."

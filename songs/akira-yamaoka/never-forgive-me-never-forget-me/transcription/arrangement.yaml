@@ -1,0 +1,8 @@
+version: 1
+patterns_file: patterns.yaml
+variants:
+  full:
+    title: Full solo fingerstyle reduction
+    description: 41-bar D-minor arpeggio with high melody, 2:20 at 70 BPM.
+    sections:
+      - {name: Full reduction, patterns: [full]}
