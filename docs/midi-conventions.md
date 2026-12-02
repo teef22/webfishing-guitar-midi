@@ -21,6 +21,7 @@ Variants:
 - 480 PPQ.
 - Time signature stored per song; 4/4, 3/4, 6/8 and other simple or compound meters are supported.
 - Tempo stored in the file; song-specific. Optional bar-boundary tempo changes are supported.
+- Optional `copyright` in `patterns.yaml` sets the MIDI copyright meta event.
 - Channel 0, program 25 (acoustic steel guitar) for general MIDI playback.
 - 3 MB maximum (the Webfishing MIDI Player limit).
 

@@ -12,6 +12,9 @@ from mido import Message, MetaMessage, MidiFile, MidiTrack, bpm2tempo
 MIDI_PPQ = 480
 MIDI_MIN_PITCH = 40
 MIDI_MAX_PITCH = 79
+DEFAULT_COPYRIGHT = (
+    "Fan-made transcription for personal use. Original song (c) Half Moon Run."
+)
 # Allow tiny differences from rounded YAML values (e.g. 0.666667 + 2.66667).
 TIME_EPSILON = 1e-4
 
@@ -77,6 +80,7 @@ class SongData:
     capo: int = 0
     # (1-based bar, BPM) changes after the initial tempo.
     tempo_changes: tuple[tuple[int, int], ...] = ()
+    copyright_text: str = DEFAULT_COPYRIGHT
 
     @property
     def beats_per_bar(self) -> float:
@@ -198,6 +202,7 @@ def load_song(patterns_path: Path) -> SongData:
     capo = _int(raw.get("capo", 0), "capo")
     if not 0 <= capo <= 12:
         raise TranscriptionError("capo must be 0..12")
+    copyright_text = _str(raw.get("copyright", DEFAULT_COPYRIGHT), "copyright")
 
     patterns_raw = raw.get("patterns")
     if not isinstance(patterns_raw, dict) or not patterns_raw:
@@ -284,6 +289,7 @@ def load_song(patterns_path: Path) -> SongData:
         patterns=patterns,
         capo=capo,
         tempo_changes=tuple(tempo_changes),
+        copyright_text=copyright_text,
     )
 
 
@@ -450,7 +456,7 @@ def write_midi(expanded: ExpandedVariant, song: SongData, output_path: Path) -> 
         0,
         MetaMessage(
             "copyright",
-            text="Fan-made transcription for personal use. Original song (c) Half Moon Run.",
+            text=song.copyright_text,
         ),
     )
     add(
